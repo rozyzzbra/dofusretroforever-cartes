@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bugs des cartes</title>
+<style>
+:root{--fond:#f4efe2;--carte:#fffdf7;--encre:#2f2a20;--doux:#756c58;--trait:#dcd2b8;--grave:#b3361f;--moyen:#a8690b;--verifier:#4d6a86;--sol:#c9d59a;--vue:#a9bcc4;--mur:#8a7f6b}
+@media(prefers-color-scheme:dark){:root{--fond:#1f1c16;--carte:#2a261e;--encre:#efe7d3;--doux:#b0a58c;--trait:#453e30;--grave:#f0866d;--moyen:#e5ae55;--verifier:#94b6d6;--sol:#6f7d43;--vue:#4d626c;--mur:#5e5646}}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--encre);font:15px/1.5 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 20px}h1{font-size:26px;margin:0 0 4px}.sous{color:var(--doux);margin:0 0 20px;max-width:75ch}
+.cols{display:grid;grid-template-columns:290px minmax(0,1fr);gap:24px;align-items:start}@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:14px;margin:16px 0 6px}nav button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;border:0;background:none;color:inherit;font:inherit;padding:7px 10px;border-radius:6px;cursor:pointer}
+nav button:hover{background:var(--carte)}nav button[aria-pressed=true]{background:var(--carte);outline:1px solid var(--trait);font-weight:600}nav b{font-variant-numeric:tabular-nums}
+.grave{color:var(--grave)}.moyen{color:var(--moyen)}.verifier{color:var(--verifier)}
+input{width:100%;padding:9px 12px;border:1px solid var(--trait);border-radius:6px;background:var(--carte);color:inherit;font:inherit}
+article{background:var(--carte);border:1px solid var(--trait);border-radius:8px;padding:12px 14px;margin-top:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px}
+article h3{margin:0;font-size:16px}article p{margin:4px 0 0;overflow-wrap:anywhere}.lieu{color:var(--doux)}canvas{display:block;max-width:100%}@media(max-width:560px){article{grid-template-columns:minmax(0,1fr)}}
+#plus{margin:16px 0;padding:9px 16px;border:1px solid var(--trait);border-radius:6px;background:var(--carte);color:inherit;font:inherit;cursor:pointer}
+.legende{color:var(--doux);font-size:13px;margin:14px 10px}
+</style>
+<main><h1>Bugs des cartes</h1><p class="sous" id="tete"></p>
+<div class="cols"><nav id="nav" aria-label="Types de bugs"></nav><section><input id="q" type="search" placeholder="Numéro de carte, coordonnées (4,-1) ou lieu" aria-label="Rechercher"><div id="liste"></div><button id="plus">Afficher la suite</button></section></div></main>
+<script>
+const D=/*DONNEES*/null,$=s=>document.querySelector(s),nb=n=>n.toLocaleString('fr-FR');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+$('#tete').textContent=`${nb(D.faites)} cartes parcourues sur ${nb(D.total)}, ${nb(D.trajets)} trajets testés. Copie du site du ${D.date}, version ${D.release.slice(0,10)}. Contrôle complet pour les ${nb(D.dehors)} cartes extérieures. Les ${nb(D.total-D.dehors)} intérieurs n’ont que la taille et le décor de vérifiés, car le site ne publie pas leurs sorties. Monstres, PNJ et cases d’arrivée ne sont pas testés.`;
+const N={grave:'Graves',moyen:'Moyens',verifier:'À vérifier'};let type=null,max=60;
+function nav(){const n=$('#nav');n.replaceChildren();for(const g in N){const ts=Object.keys(D.types).filter(t=>D.types[t][0]===g&&D.bugs.some(b=>b[0]===t));if(!ts.length)continue;n.append(el('h2',g,N[g]));
+for(const t of ts){const b=el('button');b.append(el('span','',D.types[t][1]),el('b',g,nb(D.bugs.filter(x=>x[0]===t).length)));b.setAttribute('aria-pressed',type===t);b.onclick=()=>{type=type===t?null:t;max=60;nav();liste()};n.append(b)}}
+n.append(el('p','legende','Plans : vert, on marche ; bleu, on voit à travers ; brun, mur. Point rouge : case en cause. Contour : sortie.'))}
+function plan(id,cases){const p=D.plans[id];if(!p)return el('span');const[w,h,s]=p,k=Math.min(12,220/w),c=el('canvas'),r=devicePixelRatio||1,W=w*k+2,H=h*k/2*1+k/2+2,g=c.getContext('2d');c.width=W*r;c.height=H*r;c.style.width=W+'px';c.style.height=H+'px';g.scale(r,r);
+const S=getComputedStyle(document.documentElement),col={1:S.getPropertyValue('--sol'),2:S.getPropertyValue('--vue'),3:S.getPropertyValue('--mur')},so=new Set((D.sorties[id]||[]).map(x=>x[0])),mal=new Set(cases);
+for(let i=0;i<s.length;i++){if(s[i]==='0'&&!mal.has(i))continue;const l=2*w-1,m=i%l,o=m>=w,x=1+((o?m-w:m)+(o?.5:0))*k,y=1+(Math.floor(i/l)+(o?.5:0))*k/2;g.beginPath();g.moveTo(x+k/2,y);g.lineTo(x+k,y+k/4);g.lineTo(x+k/2,y+k/2);g.lineTo(x,y+k/4);g.closePath();g.fillStyle=col[s[i]]||'transparent';g.fill();
+if(so.has(i)){g.strokeStyle=S.getPropertyValue('--encre');g.stroke()}if(mal.has(i)){g.beginPath();g.arc(x+k/2,y+k/4,3.2,0,7);g.fillStyle=S.getPropertyValue('--grave');g.fill()}}
+c.setAttribute('role','img');c.setAttribute('aria-label','Plan de la carte '+id);return c}
+function liste(){const q=$('#q').value.trim().toLowerCase(),co=/^\(?(-?\d+)\s*,\s*(-?\d+)\)?$/.exec(q);
+const l=D.bugs.filter(b=>(!type||b[0]===type)&&(!q||(co?b[2]==co[1]&&b[3]==co[2]:/^\d+$/.test(q)?b[1]==q:(b[5]+' '+b[6]).toLowerCase().includes(q)))),R={grave:0,moyen:1,verifier:2};l.sort((a,b)=>R[D.types[a[0]][0]]-R[D.types[b[0]][0]]);
+const z=$('#liste');z.replaceChildren();if(!l.length)z.append(el('p','lieu','Aucun bug pour cette recherche.'));
+for(const[t,id,x,y,sz,lieu,d,cs]of l.slice(0,max)){const a=el('article'),g=el('div');g.append(el('h3','',`Carte ${id}  (${x},${y})`),el('p','lieu',(lieu||'Lieu sans nom')+', sous-zone '+sz),el('p',D.types[t][0],D.types[t][1]),el('p','',d));a.append(g,plan(id,cs));z.append(a)}
+$('#plus').hidden=l.length<=max}
+$('#q').oninput=()=>{max=60;liste()};$('#plus').onclick=()=>{max+=60;liste()};nav();liste();
+</script></html>
