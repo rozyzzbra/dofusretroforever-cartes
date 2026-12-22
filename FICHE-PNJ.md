@@ -8,7 +8,7 @@ Vu en jeu : **Tourist (6,-22)** dit « une douce senteur printani?re, et fasse s
 
 **Pourquoi** : dans `/converted/dialogs.json`, aucun texte ne contient le caractère `"`. Les 92 dialogues et 21 réponses de Retro qui en ont un manquent tous. Les autres textes sont là, sauf quelques-uns qu’Ankama a retirés de Retro par la suite.
 
-**Cause presque sûre** : dans les fichiers de langue d’Ankama, ces textes sont écrits en morceaux collés, par exemple `D.a[2677] = "Je cherche " + "\"" + " le temps des dragons " + "\"" + " d'Acidrik.";`. Un convertisseur qui attend une seule chaîne saute la ligne. Mon propre lecteur a fait la même erreur et a perdu exactement les mêmes textes. Les autres fichiers de langue (objets, quêtes, sorts) ont peut-être le même problème : pas vérifié.
+**Cause presque sûre** : dans les fichiers de langue d’Ankama, ces textes sont écrits en morceaux collés, par exemple `D.a[2677] = "Je cherche " + "\"" + " le temps des dragons " + "\"" + " d'Acidrik.";`. Un convertisseur qui attend une seule chaîne saute la ligne. Mon propre lecteur a fait la même erreur et a perdu exactement les mêmes textes. Les objets, quêtes et sorts n’ont pas ce problème : voir `FICHE-TEXTES.md`.
 
 Quand un texte manque, le serveur envoie sa propre copie. Pour les dialogues, cette copie a perdu ses accents : dans une base StarLoco, la table `npc_questions` a déjà des `?` à la place (au moins 74 de ces dialogues). Pour les réponses, la copie est bonne : la réponse 2677 de Nacf Virgil (5,-20) s’affiche correctement.
 

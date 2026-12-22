@@ -35,6 +35,10 @@ Noms, images et textes des PNJ comparés à Retro, puis essais en jeu sur Hakef,
 - [FICHE-PNJ.md](FICHE-PNJ.md) : cause dans la conversion, PNJ touchés et résultats en jeu
 - [pnj-textes-manquants.csv](pnj-textes-manquants.csv) : la liste complète, pour un tableur
 
+## Objets, quêtes et sorts
+
+- [FICHE-TEXTES.md](FICHE-TEXTES.md) : aucun autre texte à guillemets perdu trouvé. Sorts contrôlés en entier, objets par échantillon en jeu, quêtes dans le code du client.
+
 ## À savoir
 
 Les destinations des sorties viennent de Retro classique : à relire si une zone a été changée exprès.
