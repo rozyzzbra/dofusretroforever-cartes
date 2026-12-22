@@ -30,8 +30,9 @@ Contrôle de 9 235 cartes du jeu, puis essais en jeu le 22/12/2026 (données du 
 Noms, images et textes des PNJ comparés à Retro, puis essais en jeu sur Hakef, à Astrub seulement.
 
 - Dans certains dialogues, les accents sont remplacés par des « ? ». Exemple : Tourist (6,-22).
-- Cause : tous les textes contenant un guillemet `"` manquent dans `dialogs.json` (85 dialogues et 8 réponses). Le serveur envoie alors sa copie, où les accents des dialogues sont perdus.
-- [FICHE-PNJ.md](FICHE-PNJ.md) : PNJ touchés, correction proposée et autres textes manquants
+- Cause : tous les textes contenant un guillemet `"` manquent dans `dialogs.json` (92 dialogues et 21 réponses). Le serveur envoie alors sa copie, où les accents des dialogues sont perdus.
+- **Correction prête** : [pnj-textes-a-ajouter.json](pnj-textes-a-ajouter.json) contient tous ces textes, à ajouter à `dialogs.json` (même format). Pas encore essayée en jeu.
+- [FICHE-PNJ.md](FICHE-PNJ.md) : cause dans la conversion, PNJ touchés et résultats en jeu
 - [pnj-textes-manquants.csv](pnj-textes-manquants.csv) : la liste complète, pour un tableur
 
 ## À savoir

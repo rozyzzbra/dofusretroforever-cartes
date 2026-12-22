@@ -1,127 +1,114 @@
-﻿type;numero;guillemet;pnj;lieu dans Retro;debut du texte
-dialogue;134;oui;Grizmine;(2,-1) intérieur, carte 464;Bonjour, je suis Grizmine, je suis passionné par les jeux de
-dialogue;166;oui;;;Vous n'avez pas de set de cartes ''Tragic the Gardening'', vou
-dialogue;167;oui;;;Je n'échangerai les miens contre rien au monde, excepté cont
-dialogue;306;oui;Capitaine Essacarf / Karim Katékit;(-33,-57) intérieur, carte 6164 / (10,1), carte 909;Salut à toi, je vois que tu connais l'hymne des Katékit, les
-dialogue;384;oui;Heûl Leise;;Bonjour. Je me nomme Heûl Leise, et voici mon fils adoptif M
-dialogue;387;oui;Assistant d'Otomaï;(-2,-4), carte 713;Ma devise est la suivante ''Ne donne à autrui que ce qu'il po
-dialogue;408;oui;Bowisse;(5,1) intérieur, carte 1057;Le cordonnier travaille essentiellement le cuir, pour en fai
-dialogue;591;oui;Kara Hibe;(35,5) intérieur, carte 1840;Et encore un !...''Profitez du calme d'une île déserte'' qu'il
-dialogue;604;oui;Graham Finame;(6,0) intérieur, carte 1066;Un casque solide? Et pour quoi faire? Seul un casque impress
-dialogue;675;oui;Chaferfu;(10,15) intérieur, carte 2119;Voilà tu connais l'invocation du point de croix ! Ah, non !
-dialogue;696;oui;;;La joie m'inonde de larmes,  Et ce, uniquement grâce à vous.
-dialogue;724;oui;;;Nous avons un agent double dans les rangs de la milice de Br
-dialogue;860;oui;;;Ah ces corbacs frits! Vraiment infâme. Cette Sbab ne sait vr
-dialogue;943;oui;Tek Apout;(-26,-58) intérieur, carte 6049;''Hips'' l'ami ! Comment ca va bien ''hips'' aujourd'hui  ?  Tu
-dialogue;1272;oui;Rei Nisuc;(-33,-57) intérieur, carte 6161;Je suis le chef cuistot de la milice, alors ''bas les pâtes''
-dialogue;1345;oui;Grizmine;(2,-1) intérieur, carte 464;Tu veux jouer à ''Pierre-Feuille-ciseaux'' avec moi ? Insolent
-dialogue;1495;oui;;;Je vois..je vois......C'est bien, tu as su garder le secret
-dialogue;1513;oui;;;Ah je vois de quoi tu veux parler, mon oncle m'a apporté des
-dialogue;1522;oui;;;Qu''il en soit ainsi...  Va porter cette lettre à Oto. Et con
-dialogue;1533;oui;Tavernier Pinchaut;(-27,-50) intérieur, carte 5867;Hmm, je vois que tu sais parler aux taverniers, le code de c
-dialogue;1534;oui;Tavernier Pinchaut;(-27,-50) intérieur, carte 5867;Oh, très bien, inutile de s'énerver, le code pour rentrer es
-dialogue;1593;non;;;Tu te bébrouilles pas mal toi, on bisque bême de s'y bettre
-dialogue;1629;oui;;;Merci ! Ma mère me disait toujours : ''Si tu manges des Rouge
-dialogue;1630;oui;;;Merci ! Ma mère me disait toujours : ''Si tu manges des Bluge
-dialogue;1631;oui;;;Merci ! Ma mère me disait toujours : ''Si tu manges des Blueg
-dialogue;1816;oui;;;Nous avons retrouvé Heltan, malheureusement, il a fortement
-dialogue;1908;oui;;;Il s'appelle Louc Drif : ''livreur indépendant professionnel''
-dialogue;1928;oui;;;Pour activer les pouvoirs de l'anneau, il vous faut le soume
-dialogue;2047;oui;;;Hé bien, elle a parié que les Enutrofs n'étaient pas assez c
-dialogue;2054;oui;;;C'est... Erty... env..oie ? Content... voir...... dévorer pa
-dialogue;2060;oui;;;Comment ça : '' Je n'ai pas d'épée ? ''. Reviens me voir lorsq
-dialogue;2105;oui;;;Le ''Coup-Devin'' bien sûr ! Celui grâce auquel je deviendrai
-dialogue;2106;oui;;;Un soir alors que j'étais au cimetière d'Amakna pour... hmm,
-dialogue;2146;oui;;;Hé bien, elle a parié que les Enutrofs n'étaient pas assez c
-dialogue;2214;oui;Gasdaure;(6,-19) intérieur, carte 7557;Ah ! C'est vous les renforts ?! Bon ben, on va faire avec...
-dialogue;2255;oui;;;Ah ! C'est vous les renforts ?! Bon ben, on va faire avec...
-dialogue;2261;oui;;;Créer un groupe te permet de communiquer simplement et rapid
-dialogue;2322;oui;;;Les Eniripsas m'ont dit qu'il n'y avait aucun ''nageant infec
-dialogue;2323;oui;;;Nos amis Crâ, y zont de drôles d'idées parfois. Figure toi q
-dialogue;2486;oui;;;''Va chercher de l'ambre !'' qui disait Manganèze. Ouais, faci
-dialogue;2495;oui;Garde Chopynwa;(19,-28), carte 8177;Etranger, je te salue ! Ouvre grand les fioles qui te serven
-dialogue;2508;oui;;;Répétez cinq fois : ''la Pandrista, c'est pas pour moi !'' et
-dialogue;2519;oui;;;...ce faux oeuf de dragon tombe à pic ! Et si on créait des
-dialogue;2524;oui;;;Ooh PAndawAaa ! Ecoute ma prière : '' Déesse, un p'tit verre,
-dialogue;2525;oui;Assistant Shaman;(24,-35) intérieur, carte 8200;''C'est à Boire à boire à boireuuuhhh, c'est à boire qu'il me
-dialogue;2543;oui;;;'' Si tu viens une fiole à la main, je te veux du bien '', c'e
-dialogue;2548;oui;;;Mmh... changeons de sujet : le sage Lénald est content de la
-dialogue;2549;oui;;;Il a ajouté : '' dis-lui bien qu'il ne pleut pas nous lefuser
-dialogue;2557;oui;;;Inutile de mentir, vermine insolente ! Ces oeufs diaboliques
-dialogue;2558;oui;;;Ne nie pas ! Je sais que tu as apporté un de ces maudits Dof
-dialogue;2564;oui;;;Je sais que l'une d'entle elles vit dans la folêt maléfique.
-dialogue;2603;oui;Fleurawa la Marchande;(24,-38), carte 8182;D'après l'article 33, du code pandaïque du Grandapan, ''Il es
-dialogue;2608;oui;;;Vous avez réussi ! Trois coups de chance successifs, je dois
-dialogue;2610;oui;;;Nous arrivons à la fin du premier chapitre de ce manuscrit !
-dialogue;2661;oui;;;L'Horloge Divine vit sa propre vie, et elle se stabilise d'e
-dialogue;2663;oui;;;Trés bien ! Grâce à ce Kouartz on devrait pouvoir réaliser u
-dialogue;2717;oui;;;Ne nie pas ! Je sais que tu as apporté un de ces maudits Dof
-dialogue;2795;oui;;;Ainsi le temps est venu pour toi d'aller là où le temps s'es
-dialogue;2809;oui;;;Trés bien ! Une dernière question :  Qui est l'auteur du liv
-dialogue;2818;oui;;;Ecoute mon p'tit nouveau, je devrais t'apprendre la base des
-dialogue;2841;oui;;;Un membre de l'Ordre de l'Oeil Attentif nous a rapporté les
-dialogue;2843;oui;Stayfun Bonnawa;(23,-35) intérieur, carte 8364;Bienvenue dans la chocolaterie Bonnawa ! Vous ne trouverez p
-dialogue;2879;oui;Tourist;(6,-22), carte 7440;''Que mille roses fleurissent sous vos pas, parfument vos ort
-dialogue;2991;oui;;;Pour ajouter un joueur à ton carnet, clique sur son personna
-dialogue;2992;oui;;;Pour créer un groupe, clique sur le personnage que tu désire
-dialogue;2995;oui;;;Il s'est vengé en râturant l'un de mes livres... Je sais que
-dialogue;3022;oui;;;Bien joué ! Tu sais sans doute que ce signe est celui de l'i
-dialogue;3162;oui;Krakotte;(-3,-7), carte 749;Hey, Je suis certain que tu me connais #1 ! Je suis Krakotte
-dialogue;3217;oui;Fwoued;(-5,35) intérieur, carte 9395;Je ne sais pas si tu connais le labyrinthe du Minotoror, tu
-dialogue;3362;oui;Nounou Veauté;(0,0), carte 10114;Tu trouveras la liste des nouveautés de cette mise à jour su
-dialogue;3363;oui;;;Hein ? Tu l'as fait ? Tu l'as vraiment fait ?  Euh... Bon, a
-dialogue;3961;oui;;;L'attentat avec le tofu a échoué... Je crois qu'on va faire
-dialogue;4130;oui;;;Je crois que nous nous sommes échoués sur la mauvaise île...
-dialogue;4157;oui;;;Je me suis enfermé dans cette cachette car je ne supporte pl
-dialogue;4336;oui;;;Ce que nous allons en faire ? Le vendre, bien sûr. Tu croyai
-dialogue;5402;oui;;;Allez chante avec moi ce refrain : ''Bibi bibi bibi Bibiblop.
-dialogue;5403;oui;Bibiblop;(-25,-17) intérieur, carte 11878;Allez chante avec moi ce refrain : ''C'est mon ami, Bibi. Que
-dialogue;5410;oui;;;Allez chante avec moi ce refrain : ''Quand on appelle Bibi. I
-dialogue;5447;non;;;Au coeur des marécages nauséabonds se trouve un sanctuaire o
-dialogue;5448;non;;;Normalement, il faut traverser les marécages. Je connais cep
-dialogue;5449;non;;;Seuls les aventuriers chevronnés osent s'aventurer là-bas. V
-dialogue;5451;non;;;A l'est d'ici se trouve une grotte. N'importe qui peut y ent
-dialogue;7072;oui;;;Salutations ! Je vois à votre air surpris que vous n'avez gu
-dialogue;7617;oui;;;Evidemment, et c'est pour cette raison que je te dis que tu
-dialogue;7627;oui;;;Parlez moins fort s'il vous plaît. Donc vous recherchez des
-dialogue;7682;oui;;;Hum hum !  ''  - Il faut former une équipe de quatre personne
-dialogue;8080;oui;;;Hé salut ! Moi c'est Goultard ''le juste'', t'es là pour la ba
-dialogue;8083;oui;;;Ah c'est Iop qui m'a invité, il avait besoin de quelqu'un d'
-dialogue;8257;oui;;;Je suis le petit fils d'Iop, il m'a donné plein d'œufs de Dr
-dialogue;31452;oui;;;Et oui, c'est moi, le seul l'unique. J'arrive de Vulkania. V
-réponse;121;oui;;;Participer au jeu ''Les Chopines du Hasard''
-réponse;138;oui;;;Participer au jeu ''Tragic The Gardening''
-réponse;308;oui;Bworkidais le paxifik / Bolzano Vieilletrasse;(2,5), carte 537;Se renseigner sur la ''matière''
-réponse;601;oui;Chaferfu;(10,15) intérieur, carte 2119;Dire '' En revoir ! ''.
-réponse;602;oui;Chaferfu;(10,15) intérieur, carte 2119;Dire '' Bonjour ! ''.
-réponse;1003;oui;;;Jouer à ''Pierre-Feuille-Ciseaux''
-réponse;1216;non;Gelée Royale Bleue / Gelée Royale Citron / Gelée Royale Fraise / Gelée Royale Menthe;(11,28), carte 6823 / (11,28), carte 6823 / (11,28), carte 6823 / (11,28), carte 6823;Attaquer toutes les gelées
-réponse;2677;oui;Nacf Virgil, vendeur de Parchemins;(5,-20), carte 7426;Je cherche '' le temps des dragons '' d'Acidrik.
-réponse;2909;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Cordomage
-réponse;2910;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Costumage
-réponse;2911;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Joaillomage
-réponse;2912;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Forgemage de Hache
-réponse;2913;non;;;Apprendre un autre métier
-réponse;2914;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Sculptemage d'Arcs
-réponse;2915;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Forgemage de Dagues
-réponse;2916;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Forgemage de Marteaux
-réponse;2917;non;;;Apprendre un autre métier
-réponse;2918;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Forgemage de Pelles
-réponse;2919;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Sculptemage de Bâton
-réponse;2920;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Forgemage d'Epée
-réponse;2921;non;Hel Munster;(-5,-12) intérieur, carte 2198;Apprendre le métier de Sculptemage de Baguette
-réponse;6769;non;;;Combattre chaque dopeul.
-réponse;6770;non;;;Oui
-réponse;6771;non;;;Non
-réponse;6772;non;;;Combattre chaque dopeul.
-réponse;6773;non;;;Combattre chaque dopeul.
-réponse;6774;non;;;Combattre chaque dopeul.
-réponse;6775;non;;;Combattre chaque dopeul.
-réponse;6776;non;;;Combattre chaque dopeul.
-réponse;6777;non;;;Combattre chaque dopeul.
-réponse;6778;non;;;Combattre chaque dopeul.
-réponse;6779;non;;;Combattre chaque dopeul.
-réponse;6780;non;;;Combattre chaque dopeul.
-réponse;6781;non;;;Combattre chaque dopeul.
-réponse;6782;non;;;Combattre chaque dopeul.
-réponse;8200;oui;;;Le... ''juste'' ?
+﻿type;numero;pnj;lieu dans Retro;debut du texte
+dialogue;134;Grizmine;(2,-1) intérieur, carte 464;Bonjour, je suis Grizmine, je suis passionné par les jeux de
+dialogue;166;;;Vous n'avez pas de set de cartes ''Tragic the Gardening'', vou
+dialogue;167;;;Je n'échangerai les miens contre rien au monde, excepté cont
+dialogue;306;Capitaine Essacarf / Karim Katékit;(-33,-57) intérieur, carte 6164 / (10,1), carte 909;Salut à toi, je vois que tu connais l'hymne des Katékit, les
+dialogue;384;Heûl Leise;;Bonjour. Je me nomme Heûl Leise, et voici mon fils adoptif M
+dialogue;387;Assistant d'Otomaï;(-2,-4), carte 713;Ma devise est la suivante ''Ne donne à autrui que ce qu'il po
+dialogue;408;Bowisse;(5,1) intérieur, carte 1057;Le cordonnier travaille essentiellement le cuir, pour en fai
+dialogue;591;Kara Hibe;(35,5) intérieur, carte 1840;Et encore un !...''Profitez du calme d'une île déserte'' qu'il
+dialogue;604;Graham Finame;(6,0) intérieur, carte 1066;Un casque solide? Et pour quoi faire? Seul un casque impress
+dialogue;675;Chaferfu;(10,15) intérieur, carte 2119;Voilà tu connais l'invocation du point de croix ! Ah, non !
+dialogue;696;;;La joie m'inonde de larmes,  Et ce, uniquement grâce à vous.
+dialogue;724;;;Nous avons un agent double dans les rangs de la milice de Br
+dialogue;860;;;Ah ces corbacs frits! Vraiment infâme. Cette Sbab ne sait vr
+dialogue;943;Tek Apout;(-26,-58) intérieur, carte 6049;''Hips'' l'ami ! Comment ca va bien ''hips'' aujourd'hui ?  Tu v
+dialogue;1272;Rei Nisuc;(-33,-57) intérieur, carte 6161;Je suis le chef cuistot de la milice, alors ''bas les pâtes''
+dialogue;1345;Grizmine;(2,-1) intérieur, carte 464;Tu veux jouer à ''Pierre-Feuille-ciseaux'' avec moi ? Insolent
+dialogue;1495;;;Je vois..je vois......C'est bien, tu as su garder le secret
+dialogue;1513;;;Ah je vois de quoi tu veux parler, mon oncle m'a apporté des
+dialogue;1522;;;Qu''il en soit ainsi...  Va porter cette lettre à Oto. Et con
+dialogue;1533;Tavernier Pinchaut;(-27,-50) intérieur, carte 5867;Hmm, je vois que tu sais parler aux taverniers, le code de c
+dialogue;1534;Tavernier Pinchaut;(-27,-50) intérieur, carte 5867;Oh, très bien, inutile de s'énerver, le code pour rentrer es
+dialogue;1629;;;Merci ! Ma mère me disait toujours : ''Si tu manges des Rouge
+dialogue;1630;;;Merci ! Ma mère me disait toujours : ''Si tu manges des Bluge
+dialogue;1631;;;Merci ! Ma mère me disait toujours : ''Si tu manges des Blueg
+dialogue;1816;;;Nous avons retrouvé Heltan, malheureusement, il a fortement
+dialogue;1908;;;Il s'appelle Louc Drif : ''livreur indépendant professionnel''
+dialogue;1928;;;Pour activer les pouvoirs de l'anneau, il vous faut le soume
+dialogue;2047;;;Hé bien, elle a parié que les Enutrofs n'étaient pas assez c
+dialogue;2054;;;C'est... Erty... env..oie ? Content... voir...... dévorer pa
+dialogue;2060;;;Comment ça : '' Je n'ai pas d'épée ? ''. Reviens me voir lorsq
+dialogue;2105;;;Le ''Coup-Devin'' bien sûr ! Celui grâce auquel je deviendrai
+dialogue;2106;;;Un soir alors que j'étais au cimetière d'Amakna pour... hmm,
+dialogue;2146;;;Hé bien, elle a parié que les Enutrofs n'étaient pas assez c
+dialogue;2214;Gasdaure;(6,-19) intérieur, carte 7557;Ah ! C'est vous les renforts ?! Bon ben, on va faire avec...
+dialogue;2255;;;Ah ! C'est vous les renforts ?! Bon ben, on va faire avec...
+dialogue;2261;;;Créer un groupe te permet de communiquer simplement et rapid
+dialogue;2322;;;Les Eniripsas m'ont dit qu'il n'y avait aucun ''nageant infec
+dialogue;2323;;;Nos amis Crâ, y zont de drôles d'idées parfois. Figure toi q
+dialogue;2486;;;''Va chercher de l'ambre !'' qui disait Manganèze. Ouais, faci
+dialogue;2495;Garde Chopynwa;(19,-28), carte 8177;Etranger, je te salue ! Ouvre grand les fioles qui te serven
+dialogue;2508;;;Répétez cinq fois : ''la Pandrista, c'est pas pour moi !'' et
+dialogue;2519;;;...ce faux oeuf de dragon tombe à pic ! Et si on créait des
+dialogue;2524;;;Ooh PAndawAaa ! Ecoute ma prière : '' Déesse, un p'tit verre,
+dialogue;2525;Assistant Shaman;(24,-35) intérieur, carte 8200;''C'est à Boire à boire à boireuuuhhh, c'est à boire qu'il me
+dialogue;2543;;;'' Si tu viens une fiole à la main, je te veux du bien '', c'e
+dialogue;2548;;;Mmh... changeons de sujet : le sage Lénald est content de la
+dialogue;2549;;;Il a ajouté : '' dis-lui bien qu'il ne pleut pas nous lefuser
+dialogue;2557;;;Inutile de mentir, vermine insolente ! Ces oeufs diaboliques
+dialogue;2558;;;Ne nie pas ! Je sais que tu as apporté un de ces maudits Dof
+dialogue;2564;;;Je sais que l'une d'entle elles vit dans la folêt maléfique.
+dialogue;2603;Fleurawa la Marchande;(24,-38), carte 8182;D'après l'article 33, du code pandaïque du Grandapan, ''Il es
+dialogue;2608;;;Vous avez réussi ! Trois coups de chance successifs, je dois
+dialogue;2610;;;Nous arrivons à la fin du premier chapitre de ce manuscrit !
+dialogue;2661;;;L'Horloge Divine vit sa propre vie, et elle se stabilise d'e
+dialogue;2663;;;Trés bien ! Grâce à ce Kouartz on devrait pouvoir réaliser u
+dialogue;2717;;;Ne nie pas ! Je sais que tu as apporté un de ces maudits Dof
+dialogue;2795;;;Ainsi le temps est venu pour toi d'aller là où le temps s'es
+dialogue;2809;;;Trés bien ! Une dernière question :  Qui est l'auteur du liv
+dialogue;2818;;;Ecoute mon p'tit nouveau, je devrais t'apprendre la base des
+dialogue;2841;;;Un membre de l'Ordre de l'Oeil Attentif nous a rapporté les
+dialogue;2843;Stayfun Bonnawa;(23,-35) intérieur, carte 8364;Bienvenue dans la chocolaterie Bonnawa ! Vous ne trouverez p
+dialogue;2879;Tourist;(6,-22), carte 7440;''Que mille roses fleurissent sous vos pas, parfument vos ort
+dialogue;2991;;;Pour ajouter un joueur à ton carnet, clique sur son personna
+dialogue;2992;;;Pour créer un groupe, clique sur le personnage que tu désire
+dialogue;2995;;;Il s'est vengé en râturant l'un de mes livres... Je sais que
+dialogue;3022;;;Bien joué ! Tu sais sans doute que ce signe est celui de l'i
+dialogue;3162;Krakotte;(-3,-7), carte 749;Hey, Je suis certain que tu me connais #1 ! Je suis Krakotte
+dialogue;3217;Fwoued;(-5,35) intérieur, carte 9395;Je ne sais pas si tu connais le labyrinthe du Minotoror, tu
+dialogue;3362;Nounou Veauté;(0,0), carte 10114;Tu trouveras la liste des nouveautés de cette mise à jour su
+dialogue;3363;;;Hein ? Tu l'as fait ? Tu l'as vraiment fait ?  Euh... Bon, a
+dialogue;3961;;;L'attentat avec le tofu a échoué... Je crois qu'on va faire
+dialogue;4130;;;Je crois que nous nous sommes échoués sur la mauvaise île...
+dialogue;4157;;;Je me suis enfermé dans cette cachette car je ne supporte pl
+dialogue;4336;;;Ce que nous allons en faire ? Le vendre, bien sûr. Tu croyai
+dialogue;5402;;;Allez chante avec moi ce refrain : ''Bibi bibi bibi Bibiblop.
+dialogue;5403;Bibiblop;(-25,-17) intérieur, carte 11878;Allez chante avec moi ce refrain : ''C'est mon ami, Bibi. Que
+dialogue;5410;;;Allez chante avec moi ce refrain : ''Quand on appelle Bibi. I
+dialogue;7072;;;Salutations ! Je vois à votre air surpris que vous n'avez gu
+dialogue;7617;;;Evidemment, et c'est pour cette raison que je te dis que tu
+dialogue;7668;;;Salut !  Tu es à la recherche de biens et de fortune ? Appro
+dialogue;9630;;;Il est noté :    ''Salut !  Désolé mais le Gladiatrool est te
+dialogue;9631;;;Il est noté :    ''Bonjour,  Navré mais j'ai dû m'absenter po
+dialogue;9632;;;Il est noté :    ''Bonjour, j'ai dû m'absenter temporairement
+dialogue;9640;Grizmine;(2,-1) intérieur, carte 464;Je lance un kama qui décidera de qui commence... Pile ! C'es
+dialogue;9641;;;*Vous piochez la carte ''L'Appel de Cania''. Que décidez vous
+dialogue;9642;Grizmine;(2,-1) intérieur, carte 464;*Vous piochez la carte du ''Tofu malade''. Que décidez vous de
+dialogue;9643;Grizmine;(2,-1) intérieur, carte 464;Bien essayé mais tu est tombé dans mon piège, tu as activé m
+dialogue;9644;Grizmine;(2,-1) intérieur, carte 464;À moi de piocher... Par Ecaflip ! On dirait que la chance es
+dialogue;9645;;;*La chance vous sourit, vous piochez  ''Eratz le Revendicateu
+dialogue;9646;;;*L'effet de ces cartes vous permet de piocher une carte de t
+dialogue;9647;;;*Jouer la carte ''Dofus Ocre'' permet à toutes les cartes sur
+dialogue;9899;;;Il y a certaines règles à respecter pour que le fragment pui
+réponse;121;;;Participer au jeu ''Les Chopines du Hasard''
+réponse;138;;;Participer au jeu ''Tragic The Gardening''
+réponse;308;Bworkidais le paxifik / Bolzano Vieilletrasse;(2,5), carte 537;Se renseigner sur la ''matière''
+réponse;601;Chaferfu;(10,15) intérieur, carte 2119;Dire '' En revoir ! ''.
+réponse;602;Chaferfu;(10,15) intérieur, carte 2119;Dire '' Bonjour ! ''.
+réponse;1003;;;Jouer à ''Pierre-Feuille-Ciseaux''
+réponse;2677;Nacf Virgil, vendeur de Parchemins;(5,-20), carte 7426;Je cherche '' le temps des dragons '' d'Acidrik.
+réponse;7684;;;Avaler la potion estampillée ''Bworker''
+réponse;7685;;;Avaler la potion estampillée ''Bworker''
+réponse;7686;;;Avaler la potion estampillée ''Skeunk''
+réponse;7687;;;Avaler la potion estampillée ''Maître Corbac''
+réponse;7689;;;Avaler la potion estampillée ''Skeunk''
+réponse;7690;;;Avaler la potion estampillée ''Maître Corbac''
+réponse;7786;;;Participer au jeu ''Tragic The Gardening''
+réponse;9639;Grizmine;(2,-1) intérieur, carte 464;Jouer la carte ''Garde Havou'' et passer son tour. Son effet ''
+réponse;9640;Grizmine;(2,-1) intérieur, carte 464;Jouer la carte ''Sanglier'' et détruire le DragOeuf Doré Immat
+réponse;9641;Grizmine;(2,-1) intérieur, carte 464;Jouer la carte ''Tofu malade'' afin de la faire évoluer en ''To
+réponse;9642;;;Jouer la carte ''L'Appel de Cania'' afin de piocher trois créa
+réponse;9646;;;Choisir la carte ''Dofus Ocre'' et activer son effet.
+réponse;9649;;;Jouer la carte ''Garde Havou'' et passer son tour. Son effet ''
+réponse;9650;;;Jouer la carte ''Sanglier'' et détruire le DragOeuf Doré Immat
