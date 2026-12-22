@@ -17,10 +17,11 @@ Contrôle de 9 235 cartes du jeu, puis essais en jeu le 22/12/2026 (données du 
 
 ## Intérieurs (maisons, grottes, donjons)
 
-4 200 intérieurs contrôlés hors ligne, 18 essayés en jeu le 22/12/2026.
+4 200 intérieurs contrôlés hors ligne, 39 essayés en jeu le 22/12/2026.
 
-- 3 cartes où le joueur reste coincé : 4 (-9,-12), 4080 (-8,-41) et 4175 (-3,-45)
-- Cause trouvée pour la plupart des sorties mortes : une case de type 1 est refusée en fin de trajet, alors que Retro l'accepte (10 essais sur 10). 35 sorties sur 29 cartes sont de ce type.
+- 5 cartes où le joueur reste coincé : 4 (-9,-12), 4080 (-8,-41), 4175 (-3,-45), 6928 (7,1) et 6949 (-2,-8)
+- 6 grottes fermées par un rocher coulissant qui ne s'ouvre jamais : (-2,-6), (-2,2), (-2,12), (-6,5), (-6,24) et (10,-24)
+- Cause trouvée pour la plupart des sorties mortes : une case de type 1 est refusée en fin de trajet, alors que Retro l'accepte (13 essais sur 13). 35 sorties sur 29 cartes sont de ce type.
 - [INTERIEURS-A-TESTER.md](INTERIEURS-A-TESTER.md) : résultats en jeu, correction proposée et liste des cartes à vérifier. Les groupes A à I sont des pistes, pas essayées en jeu sauf mention.
 - [tests-interieurs-en-jeu.csv](tests-interieurs-en-jeu.csv), [interieurs-a-tester.csv](interieurs-a-tester.csv), [interieurs-classement.csv](interieurs-classement.csv) : les mêmes données pour un tableur
 

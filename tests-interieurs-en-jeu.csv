@@ -8,8 +8,6 @@
 4175;4113 case 285;entrer;BUG : on arrive hors de la salle, aucun déplacement possible, /travel refusé, sortie seulement avec .astrub
 4080;3490 case 270;entrer;OK
 4080;case 127 vers 3490;ressortir par l'échelle (2 clics, après s'être écarté);BUG : rien, /travel refusé, sortie seulement avec .astrub
-2017;736 case 209;non testé;arrivé sur un plateau séparé de l'entrée
-2033;925 cases 75 et 389;entrer;rien ne se passe (entrée peut-être mal visée)
 92;35 case 354;entrer;OK
 7786;92 case 241;passage vers les chambres;rien ne se passe (type 1, 2 essais)
 92;case 294 vers 35;ressortir par le soleil (type 1);rien ne se passe
@@ -34,3 +32,35 @@
 117;case 356 vers 43;ressortir par la case devant le soleil (type 4);OK
 747;565 case 169;entrer (debout sur la case);rien ne se passe (clairière de Brouce Boulgour : peut-être voulu)
 4081;3204 case 286;entrer (2 essais);rien ne se passe
+1797;763 case 419;porte puis Entrer (maison);rien ne se passe
+752;487 case 280;entrer (temple Eniripsa);OK
+6928;752 case 154;descendre par l'échelle;OK
+6928;cases 110 et 108 vers 752;remonter par les échelles (type 1), 2 essais chacune dont un après s'être écarté;BUG : rien, sortie seulement avec .astrub
+2063;2061 case 356;entrer (temple Sacrieur);OK
+2062;2063 case 237;passage;OK
+2064;2062 case 250;passage;OK
+6949;2064 case 367;passage;OK
+6949;case 198 vers 2064;ressortir (type 1), 2 essais dont un après s'être écarté;BUG : rien, sortie seulement avec .astrub
+2017;736 case 209;entrer par le bas (grotte derrière un rocher coulissant);rien : la case est entourée de murs
+2017;736 cases 259 et 260;marcher sur la dalle qui doit ouvrir le rocher;rien ne se passe
+2033;925 case 75;entrer, debout sur la case voisine (rocher coulissant);rien ne se passe
+2033;925 case 389;entrer (2 essais);rien ne se passe
+8269;1663 case 138;entrer (rocher coulissant);rien ne se passe
+1665;51 case 254;entrer (bibliothèque);OK
+2032;1665 case 358;descendre au sous-sol;OK
+2027;2032 case 177;passage secret (type 1), aussi après avoir marché sur deux des cinq dalles;rien ne se passe
+1665;2032 case 389;remonter à la bibliothèque;OK
+1667;1665 case 183;escalier de l'étage aller puis retour;OK
+51;1665 case 301;sortir de la bibliothèque;OK
+10352;10335 case 211;non testé;/travel 6,5 mène à une autre carte (521) aux mêmes coordonnées
+2024;917 case 243;marcher sur la dalle devant le rocher;rien ne se passe
+2024;917 case 242;entrer (rocher coulissant), debout juste à côté;rien ne se passe
+8489;8207 case 386;entrer (maison pandawa);OK
+8490;8489 case 209;passage;OK
+8489;8490 case 251;passage retour;OK
+8207;8489 case 366;sortir de la maison pandawa;OK
+2034;1213 cases 394 et 409;entrer (rocher coulissant), de loin puis debout juste à côté, après avoir marché vers la dalle;rien ne se passe
+8540;8538 case 125;entrer (rocher coulissant), après avoir marché sur la case 88 qui doit l'ouvrir;rien ne se passe
+10209;4633 case 229;entrer (égouts de Brâkmar);OK
+4633;10209 case 182;ressortir par l'échelle;OK
+12065;1715 case 198;non testé;île : /travel dit « Aucun chemin à pied »

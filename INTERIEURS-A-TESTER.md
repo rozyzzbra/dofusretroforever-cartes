@@ -31,12 +31,25 @@ Non mesurable pour le mélange : 411 intérieurs qui ont une image de fond.
 - **4 (-9,-12)** : la sortie (case 436) est refusée. La grotte jumelle, carte 5, a une deuxième sortie sur la marche (case 422) qui marche : il suffit sans doute de l’ajouter ici.
 - **4080 (-8,-41)** : l’échelle de sortie (case 127) est refusée.
 - **4175 (-3,-45)** : on arrive en dehors de la salle et on ne peut plus bouger.
+- **6928 (7,1)**, sous-sol du temple Eniripsa : les deux échelles (cases 110 et 108 vers 752) sont refusées.
+- **6949 (-2,-8)**, fond du temple Sacrieur : la sortie (case 198 vers 2064) est refusée.
 
 ### Passages bloqués : la suite est inaccessible
 
 - 92 (1,-2), auberge : le passage vers les chambres (case 241 vers 7786) est refusé.
 - 160 (4,-1), moulin : l’échelle vers l’étage (case 283 vers 161) est refusée.
 - 6248 (-34,-58) : l’escalier « Entrer » vers 6250 ne fait rien.
+- 2032 (4,1), sous-sol de la bibliothèque : le passage (case 177 vers 2027) ne fait rien. Il y a cinq dalles au sol : c’est peut-être un mécanisme à part.
+
+### Grottes fermées par un rocher coulissant : aucune ne s’ouvre
+
+Six grottes essayées, six fermées. Dans Retro, le rocher (objet 6550) glisse pour laisser entrer ; sur le site il ne bouge jamais.
+
+- 2017 (-2,-6) et 8540 (10,-24) : marcher sur la case qui doit ouvrir le rocher (736 case 260, 8538 case 88) ne fait rien.
+- 2024 (-2,12) et 2034 (-6,24) : il y a une dalle sur la carte, elle ne fait rien non plus.
+- 2033 (-2,2) et 8269 (-6,5) : l’entrée ne répond pas.
+
+**Correction proposée** : programmer l’ouverture du rocher, ou laisser l’entrée toujours ouverte.
 
 ### Le soleil ne marche pas, mais la case à côté fait sortir
 
@@ -47,18 +60,23 @@ Non mesurable pour le mélange : 411 intérieurs qui ont une image de fond.
 - 4081, depuis (-15,-48) case 286 : rien, alors que Retro a un passage à cet endroit.
 - 747, depuis (10,11) case 169 : rien. C’est la clairière de Brouce Boulgour : peut-être voulu.
 - 10206, depuis (-35,-54) : la plaque ne fait rien.
-- 2033, depuis (-2,2) : rien, mais clic peut-être mal placé.
-- Maisons 11812, 11813, 11819 (Bonta) : « Entrer » ne fait rien, aucun message. 11813 est saine : ce n’est donc pas dû au mélange des cases.
+- Maisons 11812, 11813, 11819 (Bonta) et 1797 (8,-3) : « Entrer » ne fait rien, aucun message. 11813 est saine : ce n’est donc pas dû au mélange des cases. Toutes les maisons passent par ce même menu : elles sont sans doute toutes fermées.
+
+Entrées suspectes d’après le calcul, pas essayées : 1937 et 1938 (17,25), 1966 et 1967 (13,27), 8253 (25,-21), 10853 (-21,-5).
 
 ### Tout marche
 
 - 7551 (5,-18) : entrée, escalier, retour et sortie.
+- 1665 (4,1), bibliothèque : entrée, étage, sous-sol et sortie.
+- 8489 et 8490 (5,20), maison pandawa : entrée, passages et sortie.
+- 10209 (-23,31), égouts de Brâkmar : entrée et sortie.
+- 752 (7,1) et 2063, 2062, 2064 (-2,-8), temples : on entre et on avance (la sortie n’a pas été essayée).
 
 Le détail est dans `tests-interieurs-en-jeu.csv`.
 
 ### Cause commune
 
-Toutes les sorties sur une case de type 1 essayées en jeu ont été refusées : 10 sur 10, sur 7 cartes (4, 5, 92, 117, 160, 757, 4080). Dans les mêmes salles, les sorties de type 2 ou 4 essayées ont toutes marché.
+Toutes les sorties sur une case de type 1 essayées en jeu ont été refusées : 13 sur 13, sur 9 cartes (4, 5, 92, 117, 160, 757, 4080, 6928, 6949), sans compter le passage de 2032. Dans les mêmes salles, les sorties de type 2 ou 4 essayées ont toutes marché.
 
 Dans le client Retro, une case de type 1 est autorisée quand c’est la dernière du trajet (`Pathfinding.as`). Le moteur du site la refuse. Dehors, l’index du site a une liste de portes qui corrige presque tous ces cas ; pour les intérieurs, cette liste n’existe pas.
 
@@ -66,7 +84,7 @@ Dans le client Retro, une case de type 1 est autorisée quand c’est la derniè
 
 35 sorties intérieures sont de ce type, sur 29 cartes. Sur 9 cartes, toutes les sorties connues le sont : 4, 161, 4080, 4081, 4175, 4176, 6928, 6949, 7786.
 
-Parmi elles : 4, 4080 et 4175 sont vérifiées ; 161, 4176 et 7786 sont hors d’atteinte tant que le passage qui y mène est bloqué ; l’entrée de 4081 ne s’ouvre pas ; 6928 et 6949 ne sont pas testées.
+Parmi elles : 4, 4080, 4175, 6928 et 6949 sont vérifiées ; 161, 4176 et 7786 sont hors d’atteinte tant que le passage qui y mène est bloqué ; l’entrée de 4081 ne s’ouvre pas.
 
 Autres cartes concernées : 5, 92, 117, 160, 747, 757, 1619, 1798, 2017, 2018, 2027, 2028, 2029, 2032, 2033, 2034, 6168, 7551, 8269, 10352.
 
@@ -242,7 +260,7 @@ Autres cartes concernées : 5, 92, 117, 160, 747, 757, 1619, 1798, 2017, 2018, 2
 | 6928 | (7,1) | grotte ou autre | 752 (7,1) case 150 ou 752 (7,1) case 154 | oui | case 110, 108 vers 752 |
 | 6949 | (-2,-8) | grotte ou autre | 2064 (-2,-8) case 367 | oui | case 198 vers 2064 |
 | 7526 | (-20,10) | Donjon du Bworker - Salle 13 | 7534 (-20,10) case 162 ou 7525 (-20,10) | non | arrivée case 433 depuis 7525 |
-| 7786 | (1,-2) | grotte ou autre | 7792 (1,-2) case 144 ou 7791 (1,-2) case 144 | oui | case 163 vers 92 / case 165 vers 7788 / case 210 vers 7789 / case 255 vers 7790 / case 300 vers 7791 / case 345 vers 7792 |
+| 7786 | (1,-2) | grotte ou autre | 7792 (1,-2) case 144 ou 7789 (1,-2) case 144 | oui | case 163 vers 92 / case 165 vers 7788 / case 210 vers 7789 / case 255 vers 7790 / case 300 vers 7791 / case 345 vers 7792 |
 | 8269 | (-6,5) | grotte ou autre | 1663 (-6,5) case 138 ou 7288 (-6,5) case 401 | oui | case 177 vers 7288 |
 | 8279 | (28,-52) | Donjon des Firefoux - Salle 1 | 8338 (28,-52) case 73 | oui | arrivée case 100 depuis 8338 case 73 / case 86 vers 8338 |
 | 8529 | (10,-24) | grotte ou autre | 8540 (10,-24) case 177 ou 8539 (10,-24) case 387 | oui | case 235 vers 8539 |
@@ -259,7 +277,7 @@ Autres cartes concernées : 5, 92, 117, 160, 747, 757, 1619, 1798, 2017, 2018, 2
 | 10209 | (-23,30) | grotte ou autre | 4633 (-23,31) case 229 ou 6742 (-23,31) case 175 | oui | arrivée case 248 depuis 6742 case 175 |
 | 10352 | (6,5) | grotte ou autre | 10335 (6,5) case 211 | oui | case 98, 84 vers 10359 |
 | 10616 | (-57,5) | grotte ou autre | 10606 (-57,6) case 23 ou 10618 (-56,5) case 218 | non | case 411 vers 10991 |
-| 11235 | (-55,-4) | Cale de l'Arche d'Otomai - Salle 5 | 11072 (-55,-4) ou 11068 (-55,-4) | oui | arrivée case 427 depuis 11068, 11072 |
+| 11235 | (-55,-4) | Cale de l'Arche d'Otomai - Salle 5 | 11068 (-55,-4) ou 11072 (-55,-4) | oui | arrivée case 427 depuis 11068, 11072 |
 | 11518 | (-51,16) | Canopée du Kimbo - Sortie | inconnue | oui | arrivée case 216 depuis script KimboCanopy.lua |
 | 11880 | (-25,-17) | Donjon des Blops - Salle 2 | 11879 (-25,-17) | oui | arrivée case 433 depuis script Blops.lua |
 | 11883 | (-25,-17) | grotte ou autre | 11882 (-25,-17) | oui | arrivée case 433 depuis script Blops.lua |
@@ -267,7 +285,7 @@ Autres cartes concernées : 5, 92, 117, 160, 747, 757, 1619, 1798, 2017, 2018, 2
 | 11886 | (-25,-17) | Donjon des Blops - Salle 5 | 11881 (-25,-17) ou 11885 (-25,-17) | oui | arrivée case 231 depuis script Blops.lua |
 | 11937 | (-13,33) | grotte ou autre | 11936 (-13,33) | non | case 335 vers 11935 |
 | 11938 | (-13,33) | grotte ou autre | inconnue | non | arrivée case 457 depuis script Fungus.lua |
-| 11939 | (-13,33) | grotte ou autre | 11933 (-13,33) ou 11938 (-13,33) | oui | arrivée case 343 depuis 11937 / arrivée case 260 depuis 11938 |
+| 11939 | (-13,33) | grotte ou autre | 11937 (-13,33) ou 11933 (-13,33) | oui | arrivée case 343 depuis 11937 / arrivée case 260 depuis 11938 |
 
 ## G. On arrive et on ne peut pas rejoindre la sortie connue, ou l’inverse
 
@@ -286,10 +304,10 @@ Autres cartes concernées : 5, 92, 117, 160, 747, 757, 1619, 1798, 2017, 2018, 2
 | 1780 | (31,-20) | grotte ou autre | 1774 (31,-20) | oui | entrée depuis 1774, script WabbitCastle.lua ; soleils sur la carte : aucun |
 | 1795 | (38,-20) | grotte ou autre | 1785 (32,-15) ou 1789 (37,-20) | oui | entrée depuis 1785, 1789, script WabbitDungeon.lua ; soleils sur la carte : aucun |
 | 2084 | (2,-34) | Donjon Bouftou - Sortie | 2083 (2,-34) | oui | entrée depuis 2083, script Gobball.lua ; soleils sur la carte : aucun |
-| 2119 | (10,15) | Donjon des Squelettes - Sortie | 2118 (10,15) ou 2112 (10,15) | oui | entrée depuis 2112, 2118, script Skeleton.lua ; soleils sur la carte : aucun |
+| 2119 | (10,15) | Donjon des Squelettes - Sortie | 2112 (10,15) ou 2118 (10,15) | oui | entrée depuis 2112, 2118, script Skeleton.lua ; soleils sur la carte : aucun |
 | 6830 | (-9,-7) | grotte ou autre | 6829 (-9,-7) case 350 | oui | entrée depuis 6829 ; soleils sur la carte : 394 |
 | 8317 | (32,-38) | Donjon des Kitsounes - Sortie | 8314 (32,-38) | oui | entrée depuis 8314, script Kitsoune.lua ; soleils sur la carte : aucun |
-| 8351 | (19,-22) | Donjon des Bulbes - Sortie | 8296 (19,-22) ou 8290 (19,-22) | oui | entrée depuis 8290, 8296, script Bulb.lua ; soleils sur la carte : aucun |
+| 8351 | (19,-22) | Donjon des Bulbes - Sortie | 8290 (19,-22) ou 8296 (19,-22) | oui | entrée depuis 8290, 8296, script Bulb.lua ; soleils sur la carte : aucun |
 | 8497 | (18,-36) | Repaire des Pandikazes - Sortie | 8331 (18,-36) | oui | entrée depuis 8331, script Pandikazes.lua ; soleils sur la carte : aucun |
 | 8978 | (-20,10) | grotte ou autre | 8977 (-20,10) | oui | entrée depuis 8977, script Skeunk.lua ; soleils sur la carte : aucun |
 | 9120 | (-9,-14) | grotte ou autre | inconnue | oui | entrée depuis script SoftOak.lua ; soleils sur la carte : aucun |
@@ -318,7 +336,7 @@ Autres cartes concernées : 5, 92, 117, 160, 747, 757, 1619, 1798, 2017, 2018, 2
 | 11096 | (-60,-9) | Antre du Kralamoure Géant - Salle 2 | inconnue | oui | entrée depuis script LairOfTheGiantKralove.lua ; soleils sur la carte : aucun |
 | 11101 | (19,42) | grotte ou autre | 10419 (19,42) | oui | entrée depuis 10419 ; soleils sur la carte : aucun |
 | 11518 | (-51,16) | Canopée du Kimbo - Sortie | inconnue | oui | entrée depuis script KimboCanopy.lua ; soleils sur la carte : aucun |
-| 11891 | (-25,-17) | grotte ou autre | 11890 (-25,-17) ou 11889 (-25,-17) | oui | entrée depuis 11887, 11888, 11889, 11890 ; soleils sur la carte : aucun |
+| 11891 | (-25,-17) | grotte ou autre | 11887 (-25,-17) ou 11889 (-25,-17) | oui | entrée depuis 11887, 11888, 11889, 11890 ; soleils sur la carte : aucun |
 | 11940 | (-13,33) | Donjon Fungus - Salle 4 | inconnue | oui | entrée depuis script Fungus.lua ; soleils sur la carte : aucun |
 | 11966 | (-14,16) | Sanctuaire de Qu'Tan - Salle 2 | inconnue | non | entrée depuis script QuTan.lua ; soleils sur la carte : aucun |
 | 11973 | (-21,-29) | Belvédère d'Ilyzaelle - Salle 2 | inconnue | oui | entrée depuis script Ilyzaelle.lua ; soleils sur la carte : aucun |
