@@ -1,0 +1,36 @@
+﻿carte;depuis;essai;resultat
+11812;8759 case 243;porte puis Entrer;rien ne se passe (maison, menu générique)
+11813;8759 case 366;porte puis Entrer (témoin, intérieur sain);rien ne se passe
+11819;9268 case 366;porte puis Entrer;rien ne se passe
+10206;4250 case 39;marcher sur la plaque;rien ne se passe
+6248;4252 case 279;entrer puis ressortir (case 366);OK
+6250;6248 case 183;escalier puis Entrer;rien ne se passe
+4175;4113 case 285;entrer;BUG : on arrive hors de la salle, aucun déplacement possible, /travel refusé, sortie seulement avec .astrub
+4080;3490 case 270;entrer;OK
+4080;case 127 vers 3490;ressortir par l'échelle (2 clics, après s'être écarté);BUG : rien, /travel refusé, sortie seulement avec .astrub
+2017;736 case 209;non testé;arrivé sur un plateau séparé de l'entrée
+2033;925 cases 75 et 389;entrer;rien ne se passe (entrée peut-être mal visée)
+92;35 case 354;entrer;OK
+7786;92 case 241;passage vers les chambres;rien ne se passe (type 1, 2 essais)
+92;case 294 vers 35;ressortir par le soleil (type 1);rien ne se passe
+92;case 280 vers 35;ressortir par la case devant le soleil (type 4);OK
+160;7 case 367;entrer (moulin);OK
+161;160 case 283;échelle vers l'étage (type 1);rien ne se passe
+160;case 381 vers 7;ressortir par le soleil (type 1);rien ne se passe
+160;case 367 vers 7;ressortir par la case devant le soleil (type 4);OK
+4;2147 case 155;entrer;OK
+4;case 436 vers 2147;ressortir par le soleil (type 1), depuis la marche voisine 422;BUG : rien, les marches 393, 407 et 422 non plus, sortie seulement avec .astrub
+5;2142 case 250;entrer (même salle que la carte 4);OK
+5;case 436 vers 2142;ressortir par le soleil (type 1);rien ne se passe
+5;case 422 vers 2142;ressortir par la marche (type 4);OK
+7551;7428 case 312;entrer;OK
+7551;case 195 vers 7552;escalier (type 2) aller puis retour;OK
+7551;case 329 vers 7428;ressortir par le soleil (type 2);OK
+757;733 case 293;entrer;OK
+757;cases 436 et 421 vers 733;ressortir par les soleils (type 1);rien ne se passe
+757;case 407 vers 733;ressortir par la marche (type 4);OK
+117;43 case 370;entrer;OK
+117;case 370 vers 43;ressortir par le soleil (type 1), 2 essais;rien ne se passe
+117;case 356 vers 43;ressortir par la case devant le soleil (type 4);OK
+747;565 case 169;entrer (debout sur la case);rien ne se passe (clairière de Brouce Boulgour : peut-être voulu)
+4081;3204 case 286;entrer (2 essais);rien ne se passe
