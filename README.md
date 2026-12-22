@@ -22,6 +22,7 @@ Contrôle de 9 235 cartes du jeu, puis essais en jeu le 22/12/2026 (données du 
 - 5 cartes où le joueur reste coincé : 4 (-9,-12), 4080 (-8,-41), 4175 (-3,-45), 6928 (7,1) et 6949 (-2,-8)
 - 6 grottes fermées par un rocher coulissant qui ne s'ouvre jamais, sur Kelav comme sur Hakef : (-2,-6), (-2,2), (-2,12), (-6,5), (-6,24) et (10,-24)
 - Cause trouvée pour la plupart des sorties mortes : une case de type 1 est refusée en fin de trajet, alors que Retro l'accepte (13 essais sur 13). 35 sorties sur 29 cartes sont de ce type.
+- [sorties-interieurs-a-corriger.json](sorties-interieurs-a-corriger.json) ([CSV](sorties-interieurs-a-corriger.csv)) : **correction prête pour 25 sorties bloquées**, dont les 5 cartes où le joueur reste coincé. `node appliquer-sorties.mjs <dossier cells>` fait un essai, `--ecrire` applique. Simulé avec le moteur du site, pas encore essayé en jeu.
 - [INTERIEURS-A-TESTER.md](INTERIEURS-A-TESTER.md) : résultats en jeu, correction proposée et liste des cartes à vérifier. Les groupes A à I sont des pistes, pas essayées en jeu sauf mention.
 - [tests-interieurs-en-jeu.csv](tests-interieurs-en-jeu.csv), [interieurs-a-tester.csv](interieurs-a-tester.csv), [interieurs-classement.csv](interieurs-classement.csv) : les mêmes données pour un tableur
 

@@ -81,9 +81,11 @@ Le détail est dans `tests-interieurs-en-jeu.csv`.
 
 Toutes les sorties sur une case de type 1 essayées en jeu ont été refusées : 13 sur 13, sur 9 cartes (4, 5, 92, 117, 160, 757, 4080, 6928, 6949), sans compter le passage de 2032. Dans les mêmes salles, les sorties de type 2 ou 4 essayées ont toutes marché.
 
-Dans le client Retro, une case de type 1 est autorisée quand c’est la dernière du trajet (`Pathfinding.as`). Le moteur du site la refuse. Dehors, l’index du site a une liste de portes qui corrige presque tous ces cas ; pour les intérieurs, cette liste n’existe pas.
+Dans le client Retro, une case de type 1 est autorisée quand c’est la dernière du trajet (`Pathfinding.as`). Le moteur du site la refuse. Dehors, l’index du site a en plus une liste de portes, mais elle ne suffirait pas ici : le client n’ouvre une porte que si la case est déjà marchable, et une case de type 1 ne l’est pas.
 
-**Correction proposée** : ajouter cette liste de portes pour les intérieurs, ou accepter la case de type 1 en fin de trajet.
+**Correction prête** : `sorties-interieurs-a-corriger.json` (et `.csv`) passe 25 sorties du type 1 au type 2, celui des sorties qui marchent. Un seul caractère change par sortie, dans `converted/world/cells/<carte>.txt`. Le script `appliquer-sorties.mjs` le fait (essai sans écrire par défaut). Simulé avec le moteur du site : ces 25 sorties deviennent atteignables, aucune ne l’était avant. **Pas encore essayé en jeu** : si le serveur a sa propre copie des cartes, il faut y faire le même changement, et il doit connaître la destination (colonnes `vers` et `arrivee`, tirées de Retro).
+
+Les 10 autres (2017, 2018, 2027, 2028, 2029, 2032, 2033, 2034, 8269, 10352) restent inaccessibles même en type 2 : d’autres cases bloquent le passage (rocher ou mécanisme pour certaines). Elles ne sont pas dans le fichier. Sur 4081, 4175 (case 390) et 4176, le joueur arrive sur la case de sortie : il doit s’écarter puis revenir, et le serveur ne doit pas déclencher la sortie à l’arrivée.
 
 35 sorties intérieures sont de ce type, sur 29 cartes. Sur 9 cartes, toutes les sorties connues le sont : 4, 161, 4080, 4081, 4175, 4176, 6928, 6949, 7786.
 

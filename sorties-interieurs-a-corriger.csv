@@ -1,0 +1,26 @@
+﻿carte;x;y;case;vers;arrivee;position;avant;apres;piege;essai_en_jeu
+4;-9;-12;436;2147;169;4362;i;q;oui;refusée
+4080;-8;-41;127;3490;255;1272;j;r;oui;refusée
+4175;-3;-45;190;4176;407;1902;j;r;oui;pas essayée
+4175;-3;-45;390;4113;300;3902;j;r;oui;pas essayée
+6928;7;1;108;752;165;1082;j;r;oui;refusée
+6928;7;1;110;752;168;1102;j;r;oui;refusée
+6949;-2;-8;198;2064;353;1982;j;r;oui;refusée
+5;-11;-16;436;2142;265;4362;i;q;non;refusée
+92;1;-2;241;7786;177;2412;j;r;non;refusée
+92;1;-2;294;35;369;2942;j;r;non;refusée
+117;2;1;370;43;384;3702;i;q;non;refusée
+160;4;-1;283;161;282;2832;i;q;non;refusée
+160;4;-1;381;7;313;3812;i;q;non;refusée
+161;4;-1;268;160;297;2682;i;q;non;pas essayée
+747;10;11;421;565;183;4212;i;q;non;pas essayée
+747;10;11;436;565;183;4362;i;q;non;pas essayée
+757;-3;-6;421;733;307;4212;i;q;non;refusée
+757;-3;-6;436;733;307;4362;i;q;non;refusée
+1619;11;-1;215;2015;340;2152;k;s;non;pas essayée
+1798;8;-3;228;1799;241;2282;i;q;non;pas essayée
+4081;-15;-48;178;3204;300;1782;j;r;non;pas essayée
+4176;-3;-44;407;4175;205;4072;j;r;non;pas essayée
+6168;-23;38;65;11857;327;652;i;q;non;pas essayée
+7551;5;-18;241;7552;210;2412;i;q;non;pas essayée
+7786;1;-2;163;92;255;1632;j;r;non;pas essayée
