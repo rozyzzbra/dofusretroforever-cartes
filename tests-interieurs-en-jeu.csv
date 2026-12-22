@@ -64,3 +64,10 @@
 10209;4633 case 229;entrer (égouts de Brâkmar);OK
 4633;10209 case 182;ressortir par l'échelle;OK
 12065;1715 case 198;non testé;île : /travel dit « Aucun chemin à pied »
+2017;736 cases 259 et 260;Hakef : marcher sur la dalle qui doit ouvrir le rocher;rien ne se passe
+2033;925 case 75;Hakef : entrer (rocher coulissant), de loin puis à deux cases;rien ne se passe
+2024;917 cases 243 et 242;Hakef : marcher sur la dalle puis entrer (rocher coulissant);rien ne se passe
+2034;1213 cases 424 et 409;Hakef : marcher sur la dalle puis entrer (rocher coulissant);rien ne se passe
+8269;1663 case 138;Hakef : entrer (rocher coulissant), de loin;rien ne se passe
+8540;8538 cases 88 et 125;Hakef : marcher sur la case qui doit ouvrir le rocher puis entrer, debout juste à côté;rien ne se passe
+7723;7394 case 284;Hakef : porte de maison;menu avec le prix, Entrer grisé (pas de propriétaire)

@@ -26,7 +26,7 @@ Non mesurable pour le mélange : 411 intérieurs qui ont une image de fond.
 
 ## Résultats en jeu (22/12/2026)
 
-Tous ces essais ont été faits sur **Kelav (PvP)**. Les cartes sont les mêmes sur Hakef, mais les maisons, les rochers et les autres mécanismes peuvent y marcher : à revérifier là-bas.
+Tous ces essais ont été faits sur **Kelav (PvP)**. Les cartes sont les mêmes sur Hakef, mais certains mécanismes peuvent y être différents. Les maisons et les six grottes à rocher ont été revues sur Hakef le même jour ; le reste, non.
 
 ### Pièges confirmés : on entre et on ne peut plus sortir (seul `.astrub` débloque)
 
@@ -45,7 +45,7 @@ Tous ces essais ont été faits sur **Kelav (PvP)**. Les cartes sont les mêmes 
 
 ### Grottes fermées par un rocher coulissant : aucune ne s’ouvre
 
-Six grottes essayées, six fermées. Dans Retro, le rocher (objet 6550) glisse pour laisser entrer ; sur le site il ne bouge jamais.
+Six grottes essayées sur Kelav puis sur Hakef : fermées partout. Dans Retro, le rocher (objet 6550) glisse pour laisser entrer ; sur le site il ne bouge jamais.
 
 - 2017 (-2,-6) et 8540 (10,-24) : marcher sur la case qui doit ouvrir le rocher (736 case 260, 8538 case 88) ne fait rien.
 - 2024 (-2,12) et 2034 (-6,24) : il y a une dalle sur la carte, elle ne fait rien non plus.
@@ -63,6 +63,7 @@ Six grottes essayées, six fermées. Dans Retro, le rocher (objet 6550) glisse p
 - 747, depuis (10,11) case 169 : rien. C’est la clairière de Brouce Boulgour : peut-être voulu.
 - 10206, depuis (-35,-54) : la plaque ne fait rien.
 - Maisons 11812, 11813, 11819 (Bonta) et 1797 (8,-3) : « Entrer » ne fait rien, aucun message. 11813 est saine : ce n’est donc pas dû au mélange des cases. Toutes les maisons passent par ce même menu : elles sont sans doute toutes fermées sur Kelav.
+- **Sur Hakef, le système des maisons répond** : 9 maisons d’Astrub regardées sur 5 cartes, toutes à vendre entre 2 et 6 millions de kamas. « Acheter » est proposé et « Entrer » reste grisé tant que la maison n’a pas de propriétaire. Pas essayé : acheter, entrer, ressortir.
 
 Entrées suspectes d’après le calcul, pas essayées : 1937 et 1938 (17,25), 1966 et 1967 (13,27), 8253 (25,-21), 10853 (-21,-5).
 
