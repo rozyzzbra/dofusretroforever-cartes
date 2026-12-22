@@ -26,6 +26,8 @@ Non mesurable pour le mélange : 411 intérieurs qui ont une image de fond.
 
 ## Résultats en jeu (22/12/2026)
 
+Tous ces essais ont été faits sur **Kelav (PvP)**. Les cartes sont les mêmes sur Hakef, mais les maisons, les rochers et les autres mécanismes peuvent y marcher : à revérifier là-bas.
+
 ### Pièges confirmés : on entre et on ne peut plus sortir (seul `.astrub` débloque)
 
 - **4 (-9,-12)** : la sortie (case 436) est refusée. La grotte jumelle, carte 5, a une deuxième sortie sur la marche (case 422) qui marche : il suffit sans doute de l’ajouter ici.
@@ -60,7 +62,7 @@ Six grottes essayées, six fermées. Dans Retro, le rocher (objet 6550) glisse p
 - 4081, depuis (-15,-48) case 286 : rien, alors que Retro a un passage à cet endroit.
 - 747, depuis (10,11) case 169 : rien. C’est la clairière de Brouce Boulgour : peut-être voulu.
 - 10206, depuis (-35,-54) : la plaque ne fait rien.
-- Maisons 11812, 11813, 11819 (Bonta) et 1797 (8,-3) : « Entrer » ne fait rien, aucun message. 11813 est saine : ce n’est donc pas dû au mélange des cases. Toutes les maisons passent par ce même menu : elles sont sans doute toutes fermées.
+- Maisons 11812, 11813, 11819 (Bonta) et 1797 (8,-3) : « Entrer » ne fait rien, aucun message. 11813 est saine : ce n’est donc pas dû au mélange des cases. Toutes les maisons passent par ce même menu : elles sont sans doute toutes fermées sur Kelav.
 
 Entrées suspectes d’après le calcul, pas essayées : 1937 et 1938 (17,25), 1966 et 1967 (13,27), 8253 (25,-21), 10853 (-21,-5).
 
