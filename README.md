@@ -40,6 +40,12 @@ Noms, images et textes des PNJ comparés à Retro, puis essais en jeu sur Hakef,
 
 - [FICHE-TEXTES.md](FICHE-TEXTES.md) : aucun autre texte à guillemets perdu trouvé. Sorts contrôlés en entier, objets par échantillon en jeu, quêtes dans le code du client.
 
+## Monstres
+
+- [FICHE-MONSTRES.md](FICHE-MONSTRES.md) : les 826 monstres du bestiaire comparés à Retro. 285 archimonstres à 0 d’initiative, quelques monstres sans sort, sans vie ou incapables d’attaquer. Lu dans l’encyclopédie, aucun combat fait.
+- [monstres-a-corriger.json](monstres-a-corriger.json) ([CSV](monstres-a-corriger.csv)) : valeurs de remplacement, tirées de Retro 1.50.
+- [monstres-ecarts.csv](monstres-ecarts.csv) : les autres différences, peut-être voulues.
+
 ## À savoir
 
 Les destinations des sorties viennent de Retro classique : à relire si une zone a été changée exprès.
