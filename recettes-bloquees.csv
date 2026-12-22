@@ -1,0 +1,119 @@
+﻿id;ingredient;categorie;recettes_bloquees;recettes;monstre_sans_ce_butin;monstre_absent_du_bestiaire
+10715;Poudre de Créatoune;Poudre;61;Potion d'Amélioration d'Atouin / Potion d'Amélioration de Bébé Pandawa / Potion d'Amélioration de Bilby / Potion d'Amélioration de Bwak / Potion d'Amélioration de Bworky / Potion d'Amélioration de Chacha / Potion d'Amélioration de Chacha Angora / Potion d'Amélioration de Chacha Tigré / Potion d'Amélioration de Crocodaille / Potion d'Amélioration d'Ecureuil Chenapan / Potion d'Amélioration de Fëanor / Potion d'Amélioration de Koalak Sanguin ...;Fantôme Willy le Relou (765);
+920;Bois Ancestral;Bois;11;La Feuille d'Automne / Fendeuse d'Abraknyde Ancestral / Halle de Barde / Baguette d'Elya Wood / Marteau Kahr / Marteau Ridhe / La Racine Cinati / Planche en Bois Ancestral / Abrature Ancestrale / Bâton du Maître Zoth / Bouclier du Captain Amakna;Abraknyde Ancestral (173);
+13100;Orbe Fantosmyque;Ressource;7;Masque de Bouftou d'Halouine / Masque de Tofu d'Halouine / Masque de Sanglier d'Halouine / Masque de Craqueleur d'Halouine / Masque d'Abraknyde d'Halouine / Masque de Chafer Fantassin d'Halouine / Masque de Mulou d'Halouine;;
+284;Sel;Poudre;5;Baguette Deuh-Pain / Petite Pelle Woukuis / Pelle Woukuis / Grande Pelle Woukuis / Imposante Pelle Woukuis;;
+1892;Plume du Maître Corbac;Plume;5;Corbacape Mastralis / Ceinture Corbaquiale / Caresseur en Plume du Maître Corbac / Couronne du Tofu Royal / Le Kim;;289
+1088;Masque Kanniboule;Chapeau;5;Kannipiou / Masque Vaudou Thierry / Masque Vaudou Jav / Masque Vaudou Sarbak / Masque Vaudou Archer;;
+2527;Clakoss;Ressource;5;Dagues Eudin / Hache Harnée / Bottes Répané / Amunite / Bottes Qu'Tanées;;289
+2026;Lin Tempête;Céréale;4;Farine de Lin magique / Farlacoiffe / Shikacoiffe / Amulette de Qu'Tan;;688
+2036;Avoine Aurifère;Céréale;3;Farine d'Avoine Aurifère / Farlacoiffe / Shikacoiffe;;686
+602;Requin Marteau-Faucille;Poisson;2;Requin marteau-faucille vidé / Vouge à Poisson;;739
+2018;Blé d'Or;Céréale;2;Farine de Blé Magique / Epis de Farle;;684
+2021;Houblon Brillant;Céréale;2;Farine de Houblon Magique / Sabots de Farle;;687
+2029;Seigle Résistant;Céréale;2;Farine de Seigle Magique / Farlacoiffe;;689
+2032;Orge en Sucre;Céréale;2;Farine d'Orge en Sucre / Sabots de Farle;;685
+2525;Coeur du Maitre Corbac;Ressource;2;Ceinture Corbaquiale / Ceinture de l'Amant d'Ha;;289
+1728;Chacha;Familier;2;Fantôme de Chacha / Chapain;;
+1673;Patte d'Arakne Magique;Patte;1;Le Troma;Arakne (52) / Arakne Agressive (255) / Arakne Immature (982) / Arakule la Revancharde (2310) / Araknay la Galopante (2393);472
+501;Sève d'Abraknyde Retravaillée;Ressource;1;Abraknydi Vivitus;;
+848;Vieil Os de Dragoeuf;Os;1;Dragolyre;;
+911;Bottes Usées d'Hogmeiser;Botte;1;Bottes d'Hogmeiser;Chef de Guerre Bouftou (148) / Petit Chef de Guerre Bouftou (984) / Bouflet le Puéril (2324);
+1754;Poisson Igloo;Poisson;1;Poisson Igloo vidé;;731
+1759;Crabe Sourimi Exotique;Poisson;1;Crabe Sourimi exotique vidé;;730
+1762;Poisson Tigre;Poisson;1;Poisson Tigre vidé;;728
+1779;Bar Rikain;Poisson;1;Bar Rikain vidé;;736
+1784;Raie Bleue;Poisson;1;Raie bleue vidée;;737
+1786;Greu-vette Horreur;Poisson;1;Greu-vette Horreur vidé;;729
+1788;Raie de Farle;Poisson;1;Raie de Farle vidée;;737
+1790;Goujon Kiye;Poisson;1;Goujon Kiye vidé;;726
+1792;Bar Iton;Poisson;1;Bar Iton vidé;;736
+1794;Carpe d'Iem;Poisson;1;Carpe d'Iem vidée;;733
+1796;Carpette des sables;Poisson;1;Carpette des sables vidée;;733
+1799;Kralamoure Unique;Poisson;1;Kralamoure Unique vidé;;735
+1801;Perche;Poisson;1;Perche vidée;;738
+1803;Chaton-Perche;Poisson;1;Chaton-perche vidé;;738
+1807;Sardine Sombre;Poisson;1;Sardine Sombre vidée;;734
+1849;Brochet Tupe-Halett;Poisson;1;Brochet Tupe-Halett vidé;;732
+1853;Requin Marché-Libre;Poisson;1;Requin marché-libre vidé;;739
+1846;Truite Ancestrale;Poisson;1;Truite Ancestrale vidée;;727
+1933;Viande d'Oiseau ****;Viande;1;Viande d'Oiseau Conservée ****;;289
+1339;Clochettes;Fleur;1;Pierre du Savoir;Codem La Bannie (360) / Codem (386) / Dopeul Dark Vlad (422) / Codenlgaz le Problème (2433);166 / 359
+809;Petit Parchemin de Chance;Parchemin de caractéristique;1;Potion d'oubli Percepteur : Prospection;;
+1711;Chienchien;Familier;1;Fantôme de Chienchien;;
+2074;Bwak de Feu;Familier;1;Fantôme de Bwak de Feu;;265
+2075;Bwak d'Eau;Familier;1;Fantôme de Bwak d'Eau;;268
+2076;Bwak d'Air;Familier;1;Fantôme de Bwak d'Air;;267
+2077;Bwak de Terre;Familier;1;Fantôme de Bwak de Terre;;266
+7414;Petit Chacha Blanc;Familier;1;Fantôme de Petit Chacha Blanc;;
+7703;Vilain Petit Corbac;Familier;1;Fantôme du Vilain Petit Corbac;;
+8372;Fragment de Coquille d'Aquabralak le Guerrier;Coquille;1;Clef du Sanctuaire des Dragoeufs;Aquabralak le Guerrier (895);
+8371;Fragment de Coquille d'Aerohouctor le Guerrier;Coquille;1;Clef du Sanctuaire des Dragoeufs;Aerohouctor le Guerrier (894);
+8370;Fragment de Coquille d'Ignelicrobur le Guerrier;Coquille;1;Clef du Sanctuaire des Dragoeufs;Ignelicrobur le Guerrier (893);
+8374;Pierre d'Aqualikros l'Impitoyable;Pierre brute;1;Clef du Donjon des Dragoeufs;Aqualikros l'Impitoyable (877);
+8373;Pierre d'Ignerkocropos l'Affamé;Pierre brute;1;Clef du Donjon des Dragoeufs;Ignerkocropos l'Affamé (902);
+8376;Pierre d'Aerotrugobur le Malveillant;Pierre brute;1;Clef du Donjon des Dragoeufs;;904
+1771;Souris verte;Ressource;1;Dagues Ruyère;;294
+6904;Protection usagée du Bworker;Ressource;1;L'Épée Nice;;
+9764;Viande de Démon;Viande;1;Viande de Démon Conservée;Chafer Maudit (1209) / Petit Démon rapide (1218);
+9766;Viande de Démon **;Viande;1;Viande de Démon Conservée **;Sbire de Qu'Tan (1197) / Chafer Archer Maudit (1210) / Envoyé des Abysses (1219) / Sorcier Démon (1220);
+9767;Viande de Démon ***;Viande;1;Viande de Démon Conservée ***;Qu'Tan (1195) / Sbire de Qu'Tan (1197) / Sorcier Démon (1220);
+9768;Viande de Démon ****;Viande;1;Viande de Démon Conservée ****;Qu'Tan (1195) / Sbire de Qu'Tan (1197);
+9769;Viande d'Ange ***;Viande;1;Viande d'Ange Conservée ***;Ilyzaelle (1170) / Mage Céleste (1213);
+9770;Viande d'Ange ****;Viande;1;Viande d'Ange Conservée ****;Ilyzaelle (1170);
+10728;Hormone de Kouin-Kouin;Poudre;1;Potion d'Amélioration de Kouin-Kouin;Scarabosse Doré (797);
+10737;Hormone de Vilain Petit Corbac;Poudre;1;Potion d'Amélioration de Vilain Petit Corbac;;289
+10749;Hormone de Vampyrette;Poudre;1;Potion d'Amélioration de Vampyrette;Chafer Fantassin (396) / Roissingue (1057) / Roy le Merlin (2614);2786
+10808;Hormone de Dragoune Dorée;Poudre;1;Potion d'Amélioration de Dragoune Dorée;Crocabulia (854);
+10810;Hormone de Chercheur d'Ogrines;Poudre;1;Potion d'Amélioration de Chercheur d'Ogrines;Corailleur Magistral (1027);
+10835;Cachet du bizut;Pierre précieuse;1;Boufbamu;Bouftou Royal (147);
+10909;Phéromone de Tofu;Poudre;1;Phéro-Cape;Tofu (98);
+10864;Meuch;Familier;1;Fantôme de Meuch;;
+10879;Hormone de Raknaille;Poudre;1;Potion d'Amélioration de Raknaille;Shin Larve (457);
+10880;Hormone de Meuch;Poudre;1;Potion d'Amélioration de Meuch;Mob l'Eponge (928);
+10881;Hormone de Tofoudre;Poudre;1;Potion d'Amélioration de Tofoudre;Rat Noir (939) / Rat Blanc (940);
+10882;Hormone de Pykur;Poudre;1;Potion d'Amélioration de Pykur;Tynril Perfide (1086);
+10985;Chacha des Glaces;Familier;1;Fantôme de Chacha des Glaces;;
+11009;Hormone de Chacha des Glaces;Poudre;1;Potion d'amélioration de Chacha des Glaces;;
+11011;Tifoux Tigré;Familier;1;Fantôme de Tifoux Tigré;;
+11031;Hormone de Tifoux Tigré;Poudre;1;Potion d'Amélioration de Tifoux Tigré;Kimbo (1045);
+11470;Hormone de Kometh;Poudre;1;Potion d'Amélioration de Kometh;;1194
+11554;Dragoune en Armure;Familier;1;Fantôme de Dragoune en Armure;;
+11569;Viande d'Ange;Viande;1;Viande d'Ange Conservée;Garde Havou (1211);
+11570;Viande d'Ange **;Viande;1;Viande d'Ange Conservée **;Tireur d'Élite (1212);
+11711;Miniduk;Familier;1;Fantôme de Miniduk;;
+11718;Hormone de Miniduk;Poudre;1;Potion d'Amélioration de Miniduk;Silf le Rasboul Majeur (1071);
+11715;Flibalak;Familier;1;Fantôme de Flibalak;;
+11716;Hormone de Flibalak;Poudre;1;Potion d'Amélioration de Flibalak;Gourlo le Terrible (1051);
+11719;Rennowel;Familier;1;Fantôme de Rennowel;;
+11720;Hormone de Rennowel;Poudre;1;Potion d'Amélioration de Rennowel;;1194
+11728;Hormone de Oursolaire;Poudre;1;Potion d'Amélioration de Oursolaire;Meulou (232);
+11727;Oursolaire;Familier;1;Fantôme de Oursolaire;;
+11755;Chenapandi;Familier;1;Fantôme de Chenapandi;;
+11762;Hormone de Chenapandi;Poudre;1;Potion d'Amélioration de Chenapandi;Maître Pandore (612);
+11729;Tibilax;Familier;1;Fantôme de Tibilax;;
+11767;Hormone de Tibilax;Poudre;1;Potion d'Amélioration de Tibilax;;
+11775;Minipoth;Familier;1;Fantôme de Minipoth;;
+11776;Hormone de Minipoth;Poudre;1;Potion d'Amélioration de Minipoth;Maître Zoth (1052);
+11781;El Palador;Familier;1;Fantôme d'El Palador;;
+11782;Hormone de El Palador;Poudre;1;Potion d'Amélioration d'El Palador;Scarabosse Doré (797);
+11804;Glouton;Familier;1;Fantôme de Glouton;Moon (226);
+11801;Hormone de Glouton;Poudre;1;Potion d'Amélioration de Glouton;Moon (226);
+11809;Estok;Familier;1;Fantôme d'Estok;;
+11806;Hormone d'Estok;Poudre;1;Potion d'Amélioration d'Estok;Dark Vlad (107);
+12747;Tibilax Saphir;Familier;1;Fantôme de Tibilax Saphir;;
+12748;Hormone de Tibilax Saphir;Poudre;1;Potion d'Amélioration de Tibilax Saphir;Dark Vlad (107);
+12762;Hormone de Patrick le pâté de sable;Poudre;1;Potion d'Amélioration de Patrick le pâté de sable;Mob l'Eponge (928);
+12761;Patrick le pâté de sable;Familier;1;Fantôme de Patrick le pâté de sable;;
+12818;Main de Cire;Familier;1;Fantôme de Main de Cire;;
+12820;Hormone de Main de Cire;Poudre;1;Potion d'Amélioration de Main de Cire;Blop Multicolore Royal (1188);
+12819;Hormone de Karne;Poudre;1;Potion d'Amélioration de Karne;Dark Vlad (107);
+13047;Croum Volatile;Familier;1;Fantôme de Croum Volatile;;
+13057;Croum Igné;Familier;1;Fantôme de Croum Igné;;
+13062;Croum Végétal;Familier;1;Fantôme de Croum Végétal;;
+13053;Hormone de Croum Aqueux;Poudre;1;Potion d'Amélioration de Croum Aqueux;;
+13048;Hormone de Croum Volatile;Poudre;1;Potion d'Amélioration de Croum Volatile;;
+13058;Hormone de Croum Igné;Poudre;1;Potion d'Amélioration de Croum Igné;;
+13063;Hormone de Croum Végétal;Poudre;1;Potion d'Amélioration de Croum Végétal;;
+13052;Croum Aqueux;Familier;1;Fantôme de Croum Aqueux;;
+10664;Abragland;Objet utilisable;1;Masque d'Abraknyde d'Halouine;Abraknyde (47);

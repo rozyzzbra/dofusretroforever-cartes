@@ -4,6 +4,10 @@ Contrôle de 9 235 cartes du jeu, puis essais en jeu le 22/12/2026 (données du 
 
 **Ces bugs sont trouvés, pas encore corrigés.** Les fiches disent quoi corriger.
 
+**Le résumé en une page : [BILAN.md](BILAN.md).**
+
+**Avant d’appliquer une correction, lire [A-VERIFIER-AVANT.md](A-VERIFIER-AVANT.md)** : les contrôles à faire sur vos propres données pour ne pas ajouter d’erreurs.
+
 | Résultat | Sorties |
 |---|---|
 | Mortes : on va sur la case et rien ne se passe | 92 |
@@ -45,6 +49,13 @@ Noms, images et textes des PNJ comparés à Retro, puis essais en jeu sur Hakef,
 - [FICHE-MONSTRES.md](FICHE-MONSTRES.md) : les 826 monstres du bestiaire comparés à Retro. 285 archimonstres à 0 d’initiative, quelques monstres sans sort, sans vie ou incapables d’attaquer. Lu dans l’encyclopédie, aucun combat fait.
 - [monstres-a-corriger.json](monstres-a-corriger.json) ([CSV](monstres-a-corriger.csv)) : valeurs de remplacement, tirées de Retro 1.50.
 - [monstres-ecarts.csv](monstres-ecarts.csv) : les autres différences, peut-être voulues.
+
+## Objets, panoplies et recettes
+
+- [FICHE-OBJETS.md](FICHE-OBJETS.md) : 47 objets avec une mauvaise image, potions de protection en double, recettes dont un ingrédient semble introuvable. Vu en partie dans l’encyclopédie, aucune fabrication testée.
+- [objets-a-corriger.json](objets-a-corriger.json) ([CSV](objets-a-corriger.csv)) : numéros d’image de remplacement, tirés de Retro 1.39.
+- [objets-sans-image.csv](objets-sans-image.csv) : 461 autres objets sans image.
+- [recettes-bloquees.csv](recettes-bloquees.csv) : 118 ingrédients à vérifier. Ce sont des questions, pas des corrections.
 
 ## À savoir
 

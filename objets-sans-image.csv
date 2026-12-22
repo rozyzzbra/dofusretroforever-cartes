@@ -1,0 +1,462 @@
+﻿id;nom;categorie;image_actuelle;cause
+2114;Aliment inconnu;Ressource;0;numero 0
+6657;Sac à remplacer;Cadeaux;0;numero 0
+7057;Assistant du shaman;Personnage suiveur;0;numero 0
+7753;La Baguette Huve;Baguette;131;fichier absent
+8511;Arbalète de Surpuissance Ténébreuse de la Mort qui Tue;Arbalète;0;numero 0
+9037;Potion de découverte;Objet de dons;0;numero 0
+10853;Amulette de Kloug;Amulette;155;fichier absent
+11049;Coiffe de Grilliane;Chapeau;0;numero 0
+11050;Cape de Grilliane;Cape;0;numero 0
+11051;Amulette de Grilliane;Amulette;0;numero 0
+11052;Bottes de Grilliane;Botte;0;numero 0
+11055;Chapeau de Gadjète;Chapeau;0;numero 0
+11056;Cape de Gadjète;Cape;0;numero 0
+11057;Ceinture de Gadjète;Ceinture;0;numero 0
+11058;Anneau de Gadjète;Anneau;0;numero 0
+11502;Jeton Kromatique;Objet de Quête;889;fichier absent
+11525;Lancé de dé à 5 faces;Objet de Quête;0;numero 0
+11999;Dofus Ovule;Dofus;0;numero 0
+12001;Dofus Tâcheté;Dofus;0;numero 0
+12002;Dofus Vinaigrette;Dofus;0;numero 0
+12003;Dofus Cornu;Dofus;0;numero 0
+12885;Hotomaniton;Ressource;0;numero 0
+13162;Brise d'Aerdala;Objet de Quête;885;fichier absent
+13163;Miasme de Terrdala;Objet de Quête;882;fichier absent
+13164;Brûme d'Akwadala;Objet de Quête;883;fichier absent
+13165;Fumée de Feudala;Objet de Quête;884;fichier absent
+13172;Artefact Pandawushu Terre Fantomatique;Pierre précieuse;711;fichier absent
+13173;Artefact Pandawushu Air Fantomatique;Pierre précieuse;710;fichier absent
+13174;Artefact Pandawushu Eau Fantomatique;Pierre précieuse;709;fichier absent
+13175;Artefact Pandawushu Feu Fantomatique;Pierre précieuse;712;fichier absent
+13176;Sublime Artefact Pandawushu Fantomatique;Pierre précieuse;713;fichier absent
+13177;Riz Kar;Céréale;552;fichier absent
+13178;Etoffe Fantôme du Péki Garou;Etoffe;730;fichier absent
+13179;Viande Fantôme;Viande;378;fichier absent
+13180;Viande Fantôme **;Viande;379;fichier absent
+13181;Viande Fantôme ***;Viande;380;fichier absent
+13182;Viande Fantôme ****;Viande;381;fichier absent
+13183;Viande de Fantôme Conservée;Viande conservée;390;fichier absent
+13184;Viande de Fantôme Conservée **;Viande conservée;391;fichier absent
+13185;Viande de Fantôme Conservée ***;Viande conservée;392;fichier absent
+13186;Viande de Fantôme Conservée ****;Viande conservée;393;fichier absent
+13187;Viande de Fantôme Cuisinée;Viande comestible;137;fichier absent
+13188;Viande de Fantôme Cuisinée **;Viande comestible;138;fichier absent
+13189;Viande de Fantôme Cuisinée ***;Viande comestible;140;fichier absent
+13190;Viande de Fantôme Cuisinée ****;Viande comestible;139;fichier absent
+13203;Jyfus;Dofus;29;fichier absent
+13217;Médaille du Gladiatrool Valeureuse;Objet de Quête;887;fichier absent
+13223;Jeton d'entrée gratuite au Gladiatrool;Objet de Quête;888;fichier absent
+13257;Rapport de mission journalier Mercenaire;Objet de Quête;892;fichier absent
+13258;Rapport de mission hebdomadaire Mercenaire;Objet de Quête;893;fichier absent
+13259;Insigne de Mercenaire;Objet de Quête;891;fichier absent
+13301;Collier Ankaffilié;Amulette;175;fichier absent
+16000;Gladiaton;Objet de Quête;890;fichier absent
+16001;Médaille du Gladiatrool;Objet de Quête;886;fichier absent
+16268;Gladiatrool Caractéristiques;Toniques;666;fichier absent
+16269;Tonique Lucrum;Toniques;236;fichier absent
+16270;Tonique Lucrum II;Toniques;237;fichier absent
+16271;Tonique Lucrum III;Toniques;238;fichier absent
+16275;Tonique Evolutionis;Toniques;338;fichier absent
+16276;Tonique Evolutionis II;Toniques;339;fichier absent
+16277;Tonique Evolutionis III;Toniques;340;fichier absent
+16278;Tonique Divitae;Toniques;350;fichier absent
+16279;Tonique Divitae II;Toniques;351;fichier absent
+16280;Tonique Divitae III;Toniques;352;fichier absent
+16281;Tonique Ignis;Toniques;137;fichier absent
+16282;Tonique Ignis II;Toniques;138;fichier absent
+16283;Tonique Ignis III;Toniques;139;fichier absent
+16284;Tonique Aqua;Toniques;146;fichier absent
+16285;Tonique Aqua II;Toniques;147;fichier absent
+16286;Tonique Aqua III;Toniques;148;fichier absent
+16287;Tonique Terra;Toniques;128;fichier absent
+16288;Tonique Terra II;Toniques;129;fichier absent
+16289;Tonique Terra III;Toniques;130;fichier absent
+16290;Tonique Aer;Toniques;155;fichier absent
+16291;Tonique Aer II;Toniques;156;fichier absent
+16292;Tonique Aer III;Toniques;157;fichier absent
+16293;Tonique Vitale;Toniques;119;fichier absent
+16294;Tonique Vitale II;Toniques;120;fichier absent
+16295;Tonique Vitale III;Toniques;121;fichier absent
+16296;Tonique Fortis;Toniques;173;fichier absent
+16297;Tonique Fortis II;Toniques;174;fichier absent
+16298;Tonique Fortis III;Toniques;175;fichier absent
+16299;Tonique Ignis Magnus;Toniques;140;fichier absent
+16300;Tonique Ignis Magnus II;Toniques;141;fichier absent
+16301;Tonique Ignis Magnus III;Toniques;142;fichier absent
+16302;Tonique Aqua Magnus;Toniques;149;fichier absent
+16303;Tonique Aqua Magnus II;Toniques;150;fichier absent
+16304;Tonique Aqua Magnus III;Toniques;151;fichier absent
+16305;Tonique Terra Magnus;Toniques;131;fichier absent
+16306;Tonique Terra Magnus II;Toniques;132;fichier absent
+16307;Tonique Terra Magnus III;Toniques;133;fichier absent
+16308;Tonique Aer Magnus;Toniques;158;fichier absent
+16309;Tonique Aer Magnus II;Toniques;159;fichier absent
+16310;Tonique Aer Magnus III;Toniques;160;fichier absent
+16311;Tonique Vitale Magnus;Toniques;248;fichier absent
+16312;Tonique Vitale Magnus II;Toniques;249;fichier absent
+16313;Tonique Vitale Magnus III;Toniques;250;fichier absent
+16314;Tonique Potentia Magnus;Toniques;257;fichier absent
+16315;Tonique Potentia Magnus II;Toniques;258;fichier absent
+16316;Tonique Potentia Magnus III;Toniques;259;fichier absent
+16317;Tonique Ignis Perfectum;Toniques;278;fichier absent
+16318;Tonique Ignis Perfectum II;Toniques;279;fichier absent
+16319;Tonique Ignis Perfectum III;Toniques;280;fichier absent
+16320;Tonique Aqua Perfectum;Toniques;287;fichier absent
+16321;Tonique Aqua Perfectum II;Toniques;288;fichier absent
+16322;Tonique Aqua Perfectum III;Toniques;289;fichier absent
+16323;Tonique Terra Perfectum;Toniques;269;fichier absent
+16324;Tonique Terra Perfectum II;Toniques;270;fichier absent
+16325;Tonique Terra Perfectum III;Toniques;271;fichier absent
+16326;Tonique Aer Perfectum;Toniques;296;fichier absent
+16327;Tonique Aer Perfectum II;Toniques;297;fichier absent
+16328;Tonique Aer Perfectum III;Toniques;298;fichier absent
+16329;Tonique Vitale Perfectum;Toniques;251;fichier absent
+16330;Tonique Vitale Perfectum II;Toniques;252;fichier absent
+16331;Tonique Vitale Perfectum III;Toniques;253;fichier absent
+16332;Tonique Potentia Perfectum;Toniques;260;fichier absent
+16333;Tonique Potentia Perfectum II;Toniques;261;fichier absent
+16334;Tonique Potentia Perfectum III;Toniques;262;fichier absent
+16335;Tonique Criticus;Toniques;164;fichier absent
+16336;Tonique Criticus II;Toniques;165;fichier absent
+16337;Tonique Criticus III;Toniques;166;fichier absent
+16338;Tonique Actio;Toniques;107;fichier absent
+16339;Tonique Actio II;Toniques;108;fichier absent
+16340;Tonique Actio III;Toniques;109;fichier absent
+16341;Tonique Motio;Toniques;116;fichier absent
+16342;Tonique Motio II;Toniques;117;fichier absent
+16343;Tonique Motio III;Toniques;118;fichier absent
+16344;Tonique Potentia;Toniques;182;fichier absent
+16345;Tonique Potentia II;Toniques;183;fichier absent
+16346;Tonique Potentia III;Toniques;184;fichier absent
+16347;Tonique Tenacitas;Toniques;191;fichier absent
+16348;Tonique Tenacitas II;Toniques;192;fichier absent
+16349;Tonique Tenacitas III;Toniques;193;fichier absent
+16350;Tonique Ardens;Toniques;209;fichier absent
+16351;Tonique Ardens II;Toniques;210;fichier absent
+16352;Tonique Ardens III;Toniques;211;fichier absent
+16353;Tonique Udo;Toniques;218;fichier absent
+16354;Tonique Udo II;Toniques;219;fichier absent
+16355;Tonique Udo III;Toniques;220;fichier absent
+16356;Tonique Terrarius;Toniques;200;fichier absent
+16357;Tonique Terrarius II;Toniques;201;fichier absent
+16358;Tonique Terrarius III;Toniques;202;fichier absent
+16359;Tonique Ventus;Toniques;227;fichier absent
+16360;Tonique Ventus II;Toniques;228;fichier absent
+16361;Tonique Ventus III;Toniques;229;fichier absent
+16362;Tonique Ardens Magnus;Toniques;311;fichier absent
+16363;Tonique Ardens Magnus II;Toniques;312;fichier absent
+16364;Tonique Ardens Magnus III;Toniques;313;fichier absent
+16365;Tonique Udo Magnus;Toniques;320;fichier absent
+16366;Tonique Udo Magnus II;Toniques;321;fichier absent
+16367;Tonique Udo Magnus III;Toniques;322;fichier absent
+16368;Tonique Terrarius Magnus;Toniques;302;fichier absent
+16369;Tonique Terrarius Magnus II;Toniques;303;fichier absent
+16370;Tonique Terrarius Magnus III;Toniques;304;fichier absent
+16371;Tonique Ventus Magnus;Toniques;329;fichier absent
+16372;Tonique Ventus Magnus II;Toniques;330;fichier absent
+16373;Tonique Ventus Magnus III;Toniques;331;fichier absent
+16374;Tonique Favor Féca;Toniques;353;fichier absent
+16375;Tonique Favor Divinus Féca;Toniques;354;fichier absent
+16376;Tonique Favor Osamodas;Toniques;355;fichier absent
+16377;Tonique Favor Divinus Osamodas;Toniques;356;fichier absent
+16378;Tonique Favor Enutrof;Toniques;357;fichier absent
+16379;Tonique Favor Divinus Enutrof;Toniques;358;fichier absent
+16380;Tonique Favor Sram;Toniques;359;fichier absent
+16381;Tonique Favor Divinus Sram;Toniques;360;fichier absent
+16382;Tonique Favor Xelor;Toniques;361;fichier absent
+16383;Tonique Favor Divinus Xelor;Toniques;362;fichier absent
+16384;Tonique Favor Ecaflip;Toniques;363;fichier absent
+16385;Tonique Favor Divinus Ecaflip;Toniques;364;fichier absent
+16386;Tonique Favor Eniripsa;Toniques;365;fichier absent
+16387;Tonique Favor Divinus Eniripsa;Toniques;366;fichier absent
+16388;Tonique Favor Iop;Toniques;367;fichier absent
+16389;Tonique Favor Divinus Iop;Toniques;368;fichier absent
+16390;Tonique Favor Cra;Toniques;369;fichier absent
+16391;Tonique Favor Divinus Cra;Toniques;370;fichier absent
+16392;Tonique Favor Sadida;Toniques;371;fichier absent
+16393;Tonique Favor Divinus Sadida;Toniques;372;fichier absent
+16394;Tonique Favor Sacrieur;Toniques;373;fichier absent
+16395;Tonique Favor Divinus Sacrieur;Toniques;374;fichier absent
+16396;Tonique Favor Pandawa;Toniques;375;fichier absent
+16397;Tonique Favor Divinus Pandawa;Toniques;376;fichier absent
+16501;Ton. Evolutio 'Bond';Toniques;4100;fichier absent
+16502;Ton. Evolutio 'Attirance';Toniques;4138;fichier absent
+16503;Ton. Evolutio 'Tremblement';Toniques;4149;fichier absent
+16504;Ton. Evolutio 'Sacrifice';Toniques;4139;fichier absent
+16505;Ton. Evolutio 'La Gonflable';Toniques;4148;fichier absent
+16506;Ton. Evolutio 'Lien Spiritueux';Toniques;4125;fichier absent
+16507;Ton. Evolutio 'Mot Blessant';Toniques;4088;fichier absent
+16508;Ton. Mutatio 'Mot Blessant';Toniques;40880;fichier absent
+16509;Ton. Evolutio 'Feu de Brousse';Toniques;4140;fichier absent
+16510;Ton. Mutatio 'Feu de Brousse';Toniques;41400;fichier absent
+16511;Ton. Evolutio 'Punition';Toniques;4134;fichier absent
+16512;Ton. Mutatio 'Punition';Toniques;41340;fichier absent
+16513;Ton. Evolutio 'Vague à Lame';Toniques;4119;fichier absent
+16514;Ton. Mutatio 'Vague à Lame';Toniques;41190;fichier absent
+16515;Ton. Evolutio 'Mot Revitalisant';Toniques;4089;fichier absent
+16516;Ton. Mutatio 'Mot Revitalisant';Toniques;40890;fichier absent
+16517;Ton. Evolutio 'Rayon Obscur';Toniques;4066;fichier absent
+16518;Ton. Mutatio 'Rayon Obscur';Toniques;40660;fichier absent
+16519;Ton. Evolutio 'Mot de Prévention';Toniques;4092;fichier absent
+16520;Ton. Evolutio 'Mot d'Envol';Toniques;4093;fichier absent
+16521;Ton. Evolutio 'Larme';Toniques;4141;fichier absent
+16522;Ton. Mutatio 'Larme';Toniques;41410;fichier absent
+16523;Ton. Evolutio 'Piège Sournois';Toniques;4051;fichier absent
+16524;Ton. Mutatio 'Piège Sournois';Toniques;40510;fichier absent
+16525;Ton. Evolutio 'Sournoiserie';Toniques;4053;fichier absent
+16526;Ton. Mutatio 'Sournoiserie';Toniques;40530;fichier absent
+16527;Ton. Evolutio 'Aiguille';Toniques;4067;fichier absent
+16528;Ton. Mutatio 'Aiguille';Toniques;40670;fichier absent
+16529;Ton. Evolutio 'Mot Galvanisant';Toniques;4090;fichier absent
+16530;Ton. Evolutio 'Ronces Agressives';Toniques;4143;fichier absent
+16531;Ton. Mutatio 'Ronces Agressives';Toniques;41430;fichier absent
+16532;Ton. Evolutio 'Ronce';Toniques;4144;fichier absent
+16533;Ton. Mutatio 'Ronce';Toniques;41440;fichier absent
+16534;Ton. Evolutio 'Sablier du Xélor';Toniques;4065;fichier absent
+16535;Ton. Mutatio 'Sablier du Xélor';Toniques;40650;fichier absent
+16536;Ton. Evolutio 'Piège de Masse';Toniques;4054;fichier absent
+16537;Ton. Mutatio 'Piège de Masse';Toniques;40540;fichier absent
+16538;Ton. Evolutio 'Tempête de Puissance';Toniques;4094;fichier absent
+16539;Ton. Mutatio 'Tempête de Puissance';Toniques;40940;fichier absent
+16540;Ton. Evolutio 'Pile ou Face';Toniques;4154;fichier absent
+16541;Ton. Mutatio 'Pile ou Face';Toniques;41540;fichier absent
+16542;Ton. Evolutio 'Épée Destructrice';Toniques;4095;fichier absent
+16543;Ton. Mutatio 'Épée Destructrice';Toniques;40950;fichier absent
+16544;Ton. Evolutio 'Immunité';Toniques;4033;fichier absent
+16545;Ton. Evolutio 'Piège Attractif';Toniques;4058;fichier absent
+16546;Ton. Evolutio 'Gelure';Toniques;4060;fichier absent
+16547;Ton. Mutatio 'Gelure';Toniques;40600;fichier absent
+16548;Ton. Evolutio 'Flèche de Ralliement';Toniques;4108;fichier absent
+16549;Ton. Mutatio 'Flèche de Ralliement';Toniques;41080;fichier absent
+16550;Ton. Evolutio 'Momification';Toniques;4068;fichier absent
+16551;Ton. Evolutio 'Griffe Cinglante';Toniques;4037;fichier absent
+16552;Ton. Mutatio 'Griffe Cinglante';Toniques;40370;fichier absent
+16553;Ton. Evolutio 'Dévouement';Toniques;4070;fichier absent
+16554;Ton. Evolutio 'Flou';Toniques;4071;fichier absent
+16555;Ton. Evolutio 'Épée Céleste';Toniques;4096;fichier absent
+16556;Ton. Mutatio 'Épée Céleste';Toniques;40960;fichier absent
+16557;Ton. Evolutio 'Concentration';Toniques;4097;fichier absent
+16558;Ton. Mutatio 'Concentration';Toniques;40970;fichier absent
+16559;Ton. Evolutio 'Aveuglement';Toniques;4072;fichier absent
+16560;Ton. Mutatio 'Aveuglement';Toniques;40720;fichier absent
+16561;Ton. Evolutio 'Ronce Apaisante';Toniques;4146;fichier absent
+16562;Ton. Evolutio 'Griserie';Toniques;4123;fichier absent
+16563;Ton. Mutatio 'Griserie';Toniques;41230;fichier absent
+16564;Ton. Evolutio 'Absorption';Toniques;4130;fichier absent
+16565;Ton. Mutatio 'Absorption';Toniques;41300;fichier absent
+16566;Ton. Evolutio 'Glyphe Agressif';Toniques;4027;fichier absent
+16567;Ton. Mutatio 'Glyphe Agressif';Toniques;40270;fichier absent
+16568;Ton. Evolutio 'Dissolution';Toniques;4131;fichier absent
+16569;Ton. Mutatio 'Dissolution';Toniques;41310;fichier absent
+16570;Ton. Evolutio 'Topkaj';Toniques;4155;fichier absent
+16571;Ton. Mutatio 'Topkaj';Toniques;41550;fichier absent
+16572;Ton. Evolutio 'Pied du Sacrieur';Toniques;4133;fichier absent
+16573;Ton. Mutatio 'Pied du Sacrieur';Toniques;41330;fichier absent
+16574;Ton. Evolutio 'Arnaque';Toniques;4050;fichier absent
+16575;Ton. Mutatio 'Arnaque';Toniques;40500;fichier absent
+16576;Ton. Evolutio 'Glyphe Enflammé';Toniques;4024;fichier absent
+16577;Ton. Mutatio 'Glyphe Enflammé';Toniques;40240;fichier absent
+16578;Ton. Evolutio 'Épée de Iop';Toniques;4098;fichier absent
+16579;Ton. Mutatio 'Épée de Iop';Toniques;40980;fichier absent
+16580;Ton. Evolutio 'Intimidation';Toniques;4102;fichier absent
+16581;Ton. Evolutio 'Langue Rapeuse';Toniques;4156;fichier absent
+16582;Ton. Mutatio 'Langue Rapeuse';Toniques;41560;fichier absent
+16583;Ton. Evolutio 'Flèche Cinglante';Toniques;4116;fichier absent
+16584;Ton. Evolutio 'Science du Bâton';Toniques;4073;fichier absent
+16585;Ton. Evolutio 'Transposition';Toniques;4135;fichier absent
+16586;Ton. Evolutio 'Soin Animal';Toniques;4046;fichier absent
+16587;Ton. Evolutio 'Retour du Bâton';Toniques;4029;fichier absent
+16588;Ton. Mutatio 'Retour du Bâton';Toniques;40290;fichier absent
+16589;Ton. Evolutio 'Bouclier Feca';Toniques;4032;fichier absent
+16590;Ton. Evolutio 'Invocation du Dragonnet Rouge';Toniques;4035;fichier absent
+16591;Ton. Mutatio 'Invocation du Dragonnet Rouge';Toniques;40350;fichier absent
+16592;Ton. Evolutio 'Invocation du Bwork Mage';Toniques;4038;fichier absent
+16593;Ton. Mutatio 'Invocation du Bwork Mage';Toniques;40380;fichier absent
+16594;Ton. Evolutio 'Frappe du Craqueleur';Toniques;4041;fichier absent
+16595;Ton. Mutatio 'Frappe du Craqueleur';Toniques;40410;fichier absent
+16596;Ton. Evolutio 'Attaque Mortelle';Toniques;4049;fichier absent
+16597;Ton. Mutatio 'Attaque Mortelle';Toniques;40490;fichier absent
+16598;Ton. Evolutio 'Fouet';Toniques;4044;fichier absent
+16599;Ton. Evolutio 'Invisibilité';Toniques;4062;fichier absent
+16600;Ton. Evolutio 'Flétrissement';Toniques;4063;fichier absent
+16601;Ton. Mutatio 'Flétrissement';Toniques;40630;fichier absent
+16602;Ton. Evolutio 'Horloge';Toniques;4064;fichier absent
+16603;Ton. Mutatio 'Horloge';Toniques;40640;fichier absent
+16604;Ton. Evolutio 'Fuite';Toniques;4069;fichier absent
+16605;Ton. Evolutio 'Pelle Massacrante';Toniques;4074;fichier absent
+16606;Ton. Mutatio 'Pelle Massacrante';Toniques;40740;fichier absent
+16607;Ton. Evolutio 'Mot Vampirique';Toniques;4084;fichier absent
+16608;Ton. Mutatio 'Mot Vampirique';Toniques;40840;fichier absent
+16609;Ton. Evolutio 'Souffle';Toniques;4103;fichier absent
+16610;Ton. Evolutio 'Flèche Punitive';Toniques;4107;fichier absent
+16611;Ton. Mutatio 'Flèche Punitive';Toniques;41070;fichier absent
+16612;Ton. Evolutio 'Flèche de Recul';Toniques;4110;fichier absent
+16613;Ton. Mutatio 'Flèche de Recul';Toniques;41100;fichier absent
+16614;Ton. Evolutio 'Flèche Magique';Toniques;4112;fichier absent
+16615;Ton. Mutatio 'Flèche Magique';Toniques;41120;fichier absent
+16616;Ton. Evolutio 'Dégobillage';Toniques;4117;fichier absent
+16617;Ton. Mutatio 'Dégobillage';Toniques;41170;fichier absent
+16618;Ton. Evolutio 'Souffle Alcoolisé';Toniques;4122;fichier absent
+16619;Ton. Mutatio 'Souffle Alcoolisé';Toniques;41220;fichier absent
+16620;Ton. Evolutio 'Invocation du Craqueleur';Toniques;4042;fichier absent
+16621;Ton. Mutatio 'Invocation du Craqueleur';Toniques;40420;fichier absent
+16622;Ton. Evolutio 'Lait de Bambou';Toniques;4124;fichier absent
+16623;Ton. Evolutio 'Picole';Toniques;4128;fichier absent
+16624;Ton. Evolutio 'Assaut';Toniques;4129;fichier absent
+16625;Ton. Mutatio 'Assaut';Toniques;41290;fichier absent
+16626;Ton. Evolutio 'Piège Répulsif';Toniques;4056;fichier absent
+16627;Ton. Evolutio 'Bénédiction Animale';Toniques;4047;fichier absent
+16628;Ton. Evolutio 'Furie';Toniques;4132;fichier absent
+16629;Ton. Mutatio 'Furie';Toniques;41320;fichier absent
+16630;Ton. Evolutio 'Double';Toniques;4061;fichier absent
+16631;Ton. Evolutio 'Puissance';Toniques;4101;fichier absent
+16632;Ton. Evolutio 'Souillure';Toniques;4127;fichier absent
+16633;Ton. Evolutio 'Châtiment';Toniques;4137;fichier absent
+16634;Ton. Evolutio 'Arbre';Toniques;4147;fichier absent
+16635;Ton. Evolutio 'Griffe Joueuse';Toniques;4153;fichier absent
+16636;Ton. Mutatio 'Griffe Joueuse';Toniques;41530;fichier absent
+16637;Ton. Evolutio 'Bluff';Toniques;4157;fichier absent
+16638;Ton. Mutatio 'Bluff';Toniques;41570;fichier absent
+16639;Ton. Evolutio 'Griffe de Ceangal';Toniques;4158;fichier absent
+16640;Ton. Mutatio 'Griffe de Ceangal';Toniques;41580;fichier absent
+16641;Ton. Evolutio 'Roulette';Toniques;4159;fichier absent
+16642;Ton. Evolutio 'Bond du Félin';Toniques;4160;fichier absent
+16643;Ton. Evolutio 'Roue de la Fortune';Toniques;4161;fichier absent
+16644;Ton. Evolutio 'Odorat';Toniques;4162;fichier absent
+16645;Ton. Evolutio 'Attaque Nuageuse';Toniques;4026;fichier absent
+16646;Ton. Mutatio 'Attaque Nuageuse';Toniques;40260;fichier absent
+16647;Ton. Evolutio 'Bulle';Toniques;4030;fichier absent
+16648;Ton. Mutatio 'Bulle';Toniques;40300;fichier absent
+16649;Ton. Evolutio 'Clé Réductrice';Toniques;4083;fichier absent
+16650;Ton. Evolutio 'Griffe Spectrale';Toniques;4034;fichier absent
+16651;Ton. Mutatio 'Griffe Spectrale';Toniques;40340;fichier absent
+16652;Ton. Evolutio 'Maladresse de Masse';Toniques;4081;fichier absent
+16653;Ton. Evolutio 'Flèche de Dispersion';Toniques;4114;fichier absent
+16654;Ton. Evolutio 'Tir Puissant';Toniques;4115;fichier absent
+16655;Ton. Evolutio 'Piqûre Motivante';Toniques;4045;fichier absent
+16656;Ton. Evolutio 'Lancer de Pièces';Toniques;4075;fichier absent
+16657;Ton. Mutatio 'Lancer de Pièces';Toniques;40750;fichier absent
+16658;Ton. Evolutio 'Remblai';Toniques;4076;fichier absent
+16659;Ton. Mutatio 'Remblai';Toniques;40760;fichier absent
+16660;Ton. Evolutio 'Pelle du Jugement';Toniques;4077;fichier absent
+16661;Ton. Mutatio 'Pelle du Jugement';Toniques;40770;fichier absent
+16662;Ton. Evolutio 'Pelle Fantomatique';Toniques;4078;fichier absent
+16663;Ton. Mutatio 'Pelle Fantomatique';Toniques;40780;fichier absent
+16664;Ton. Evolutio 'Force de l'Âge';Toniques;4079;fichier absent
+16665;Ton. Mutatio 'Force de l'Âge';Toniques;40790;fichier absent
+16666;Ton. Evolutio 'Maladresse';Toniques;4080;fichier absent
+16667;Ton. Evolutio 'Accéleration';Toniques;4082;fichier absent
+16668;Ton. Evolutio 'Coup Sournois';Toniques;4048;fichier absent
+16669;Ton. Mutatio 'Coup Sournois';Toniques;40480;fichier absent
+16670;Ton. Evolutio 'Téléportation';Toniques;4031;fichier absent
+16671;Ton. Evolutio 'Mot Incurable';Toniques;4085;fichier absent
+16672;Ton. Mutatio 'Mot Incurable';Toniques;40850;fichier absent
+16673;Ton. Evolutio 'Ronces Multiples';Toniques;4145;fichier absent
+16674;Ton. Mutatio 'Ronces Multiples';Toniques;41450;fichier absent
+16675;Ton. Evolutio 'Oeil de Taupe';Toniques;4113;fichier absent
+16676;Ton. Evolutio 'Herbe Folle';Toniques;4142;fichier absent
+16677;Ton. Mutatio 'Herbe Folle';Toniques;41420;fichier absent
+16678;Ton. Evolutio 'Pandatak';Toniques;4118;fichier absent
+16679;Ton. Mutatio 'Pandatak';Toniques;41180;fichier absent
+16680;Ton. Evolutio 'Colère de Iop';Toniques;4099;fichier absent
+16681;Ton. Mutatio 'Colère de Iop';Toniques;40990;fichier absent
+16682;Ton. Evolutio 'Biture';Toniques;4120;fichier absent
+16683;Ton. Mutatio 'Biture';Toniques;41200;fichier absent
+16684;Ton. Evolutio 'Mot Stimulant';Toniques;4091;fichier absent
+16685;Ton. Evolutio 'Flèche Explosive';Toniques;4106;fichier absent
+16686;Ton. Mutatio 'Flèche Explosive';Toniques;41060;fichier absent
+16687;Ton. Evolutio 'Flèche d'Expiation';Toniques;4111;fichier absent
+16688;Ton. Mutatio 'Flèche d'Expiation';Toniques;41110;fichier absent
+16689;Ton. Evolutio 'Mot de Sacrifice';Toniques;4086;fichier absent
+16690;Ton. Mutatio 'Mot de Sacrifice';Toniques;40860;fichier absent
+16691;Ton. Evolutio 'Mot Soignant';Toniques;4087;fichier absent
+16692;Ton. Mutatio 'Mot Soignant';Toniques;40870;fichier absent
+17197;Petite Rune de Réinitialisation;Rune de forgemagie;0;numero 0
+17198;Moyenne Rune de Réinitialisation;Rune de forgemagie;0;numero 0
+17199;Grande Rune de Réinitialisation;Rune de forgemagie;0;numero 0
+17200;Rune de Réinitialisation;Rune de forgemagie;0;numero 0
+17202;Rune Rare;Rune de forgemagie;0;numero 0
+17203;Rune Parfait;Rune de forgemagie;0;numero 0
+17204;Rune Légendaire;Rune de forgemagie;0;numero 0
+17205;Rune Primal;Rune de forgemagie;0;numero 0
+30000;Relique Vainqueur du Kimbo;Objet de Quête;0;numero 0
+30001;Relique kralamour monstreux;Objet de Quête;0;numero 0
+2007196;Bouclier Pandawushuka;Bouclier;1000272;fichier absent
+2013357;Bouclisceau;Bouclier;1000215;fichier absent
+2013358;Briseur;Bouclier;1000216;fichier absent
+2013370;Verrouclier;Bouclier;1000167;fichier absent
+2013382;Bouclier du Crâne;Bouclier;1000217;fichier absent
+2013386;Bouclier de l'amitié;Bouclier;1000218;fichier absent
+2013410;Bouclier d'Annivers'Or;Bouclier;1000274;fichier absent
+2013421;Bouclier brumeux;Bouclier;1000222;fichier absent
+2013426;Bouclier Porte-à-Faux;Bouclier;1000223;fichier absent
+2013429;Bouclier osseux;Bouclier;1000224;fichier absent
+2013433;Bouclier Double Tranchant;Bouclier;1000225;fichier absent
+2013441;Bouclier de javian;Bouclier;1000227;fichier absent
+2013445;Bouclier Corsé;Bouclier;1000233;fichier absent
+2013449;Écu Foudroyant;Bouclier;1000234;fichier absent
+2013453;Patoune des glaces;Bouclier;1000226;fichier absent
+2013460;Bouclier trophée du Sapik;Bouclier;1000219;fichier absent
+2013461;Bouclier trophée du Papa Nowel;Bouclier;1000220;fichier absent
+2013462;Bouclier trophée du Père Fwetar;Bouclier;1000221;fichier absent
+2013463;Bouclier trophée du Blop Reinette Royal;Bouclier;1000228;fichier absent
+2013464;Bouclier trophée du Blop Indigo Royal;Bouclier;1000230;fichier absent
+2013465;Bouclier trophée du Blop Griotte Royal;Bouclier;1000229;fichier absent
+2013466;Bouclier trophée du Blop Coco Royal;Bouclier;1000231;fichier absent
+2013467;Bouclier trophée du Blop Multicolore Royal;Bouclier;1000232;fichier absent
+2013468;Bouclier trophée du Bulbig;Bouclier;1000238;fichier absent
+2013469;Bouclier trophée du Rat Blanc;Bouclier;1000237;fichier absent
+2013470;Bouclier trophée du Maître Pandore;Bouclier;1000236;fichier absent
+2013471;Bouclier trophée d'Ilyzaelle;Bouclier;1000239;fichier absent
+2013472;Bouclier trophée du Qu'Tan;Bouclier;1000240;fichier absent
+2013473;Bouclier trophée du Mob l'Éponge;Bouclier;1000241;fichier absent
+2013474;Bouclier trophée du Gourlo le Terrible;Bouclier;1000242;fichier absent
+2013475;Bouclier trophée du Tofu Royal;Bouclier;1000243;fichier absent
+2013478;Ankarogo;Bouclier;1000244;fichier absent
+2013482;Bouclier Atiredel;Bouclier;1000245;fichier absent
+2013532;Ankhlier;Bouclier;1000247;fichier absent
+2013536;Bouclier Truqué;Bouclier;1000249;fichier absent
+2013570;Écu Aux Milles Succès;Bouclier;1000250;fichier absent
+2013576;Bouc'ailleux;Bouclier;1000251;fichier absent
+2013585;Bouclier Démonastre;Bouclier;1000248;fichier absent
+2013590;Bouclier de la Bouk;Bouclier;1000252;fichier absent
+2013592;Bouclier des âmes;Bouclier;1000168;fichier absent
+2013593;L'Écu Ksai Métier;Bouclier;1000253;fichier absent
+2013594;L'Écu Ksai Exploration;Bouclier;1000254;fichier absent
+2013595;L'Écu Ksai Élevage;Bouclier;1000255;fichier absent
+2013596;L'Écu Ksai Quête;Bouclier;1000256;fichier absent
+2013597;L'Écu Ksai Donjon;Bouclier;1000257;fichier absent
+2013598;L'Écu Ksai Monstre;Bouclier;1000258;fichier absent
+2013612;Bouclier du Brutarbare;Bouclier;1000262;fichier absent
+2013616;Blason du Subtilame;Bouclier;1000261;fichier absent
+2013620;Volclier;Bouclier;1000260;fichier absent
+2013628;Bouclier ornemental de Rosal;Bouclier;1000235;fichier absent
+2013630;Bouclier trophée du Koulosse corrompu;Bouclier;1000267;fichier absent
+2013631;Bouclier trophée du Bulbig corrompu;Bouclier;1000266;fichier absent
+2013632;Bouclier trophée du Dragon Cochon corrompu;Bouclier;1000265;fichier absent
+2013633;Bouclier trophée du Rasboul corrompu;Bouclier;1000264;fichier absent
+2013640;Bouclier Anathor;Bouclier;1000263;fichier absent
+2013644;Bouclier de l'exterminateur;Bouclier;1000271;fichier absent
+2013648;Faille Terrestre;Bouclier;1000276;fichier absent
+2013656;Bouclier Démoniaque;Bouclier;1000269;fichier absent
+2013660;Pampre de Pouchecot;Bouclier;1000268;fichier absent
+2013672;Dernière Sommation;Bouclier;1000275;fichier absent
+2013679;Bouclier trophée du Kralamour Géant;Bouclier;1000281;fichier absent
+2013682;Tentaclier Kralamouresque;Bouclier;1000277;fichier absent
+2013686;Aquabouclier;Bouclier;1000278;fichier absent
+2013690;Égide de Sagesse;Bouclier;1000282;fichier absent
+2013700;Apologie du combat;Bouclier;1000279;fichier absent
+2013704;Pentaclier;Bouclier;1000280;fichier absent
+2013712;Pavois du Mascarin;Bouclier;1000270;fichier absent
+2013716;Bouclier de Zi;Bouclier;1000283;fichier absent
+2013755;Marmiclier;Bouclier;1000284;fichier absent
+2013784;Cadran Élémentaire Polykrome;Bouclier;1000286;fichier absent
+2013794;Égide Obscure;Bouclier;1000285;fichier absent
+2013798;Bouclier de Welsh;Bouclier;1000290;fichier absent
+2013805;Bouclier K-nine;Bouclier;1000287;fichier absent
+2013809;Ombre de Zabelle;Bouclier;1000291;fichier absent
+2020359;Rondache draconique;Bouclier;1000289;fichier absent
+2020364;Pavois de l'Aiglon;Bouclier;1000288;fichier absent
+2020370;B'Houx-clier;Bouclier;1000293;fichier absent
+2020372;Bisclier de Nowel;Bouclier;1000292;fichier absent
